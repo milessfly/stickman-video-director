@@ -204,6 +204,8 @@ SHOTS["shot-8"] = (25.761, 29.089375, {
 })
 
 for sid, (t0, t1, notes) in SHOTS.items():
+    if sid not in FRESH:
+        continue  # this preview scope does not include the shot; skip
     for check, (t, detail) in notes.items():
         ft = fresh_time(sid, t, t0, t1)
         set_check(sid, check, "pass", [obs(ft, detail, shot=sid)])
