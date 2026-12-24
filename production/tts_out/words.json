@@ -1,0 +1,485 @@
+[
+  {
+    "index": 0,
+    "word": "My",
+    "clean": "my",
+    "start": 0.23,
+    "end": 0.36750000000000005
+  },
+  {
+    "index": 1,
+    "word": "phone",
+    "clean": "phone",
+    "start": 0.3675,
+    "end": 0.6925
+  },
+  {
+    "index": 2,
+    "word": "hits",
+    "clean": "hits",
+    "start": 0.705,
+    "end": 0.9175
+  },
+  {
+    "index": 3,
+    "word": "twenty",
+    "clean": "twenty",
+    "start": 0.9175,
+    "end": 1.255
+  },
+  {
+    "index": 4,
+    "word": "percent",
+    "clean": "percent",
+    "start": 1.255,
+    "end": 1.805
+  },
+  {
+    "index": 5,
+    "word": "I'll",
+    "clean": "ill",
+    "start": 2.205,
+    "end": 2.3175
+  },
+  {
+    "index": 6,
+    "word": "charge",
+    "clean": "charge",
+    "start": 2.3175,
+    "end": 2.63
+  },
+  {
+    "index": 7,
+    "word": "it",
+    "clean": "it",
+    "start": 2.6425,
+    "end": 2.7175000000000002
+  },
+  {
+    "index": 8,
+    "word": "later",
+    "clean": "later",
+    "start": 2.73,
+    "end": 3.055
+  },
+  {
+    "index": 9,
+    "word": "Ten",
+    "clean": "ten",
+    "start": 3.455,
+    "end": 3.6550000000000002
+  },
+  {
+    "index": 10,
+    "word": "percent",
+    "clean": "percent",
+    "start": 3.655,
+    "end": 4.205
+  },
+  {
+    "index": 11,
+    "word": "Still",
+    "clean": "still",
+    "start": 4.6049999999999995,
+    "end": 4.842499999999999
+  },
+  {
+    "index": 12,
+    "word": "fine",
+    "clean": "fine",
+    "start": 4.8549999999999995,
+    "end": 5.255
+  },
+  {
+    "index": 13,
+    "word": "I'm",
+    "clean": "im",
+    "start": 5.655,
+    "end": 5.755
+  },
+  {
+    "index": 14,
+    "word": "watching",
+    "clean": "watching",
+    "start": 5.755,
+    "end": 6.055
+  },
+  {
+    "index": 15,
+    "word": "one",
+    "clean": "one",
+    "start": 6.055,
+    "end": 6.13
+  },
+  {
+    "index": 16,
+    "word": "more",
+    "clean": "more",
+    "start": 6.13,
+    "end": 6.2675
+  },
+  {
+    "index": 17,
+    "word": "video",
+    "clean": "video",
+    "start": 6.2675,
+    "end": 6.705
+  },
+  {
+    "index": 18,
+    "word": "Five",
+    "clean": "five",
+    "start": 7.205,
+    "end": 7.405
+  },
+  {
+    "index": 19,
+    "word": "percent",
+    "clean": "percent",
+    "start": 7.405,
+    "end": 7.905
+  },
+  {
+    "index": 20,
+    "word": "Okay",
+    "clean": "okay",
+    "start": 8.305000000000001,
+    "end": 8.555000000000001
+  },
+  {
+    "index": 21,
+    "word": "this",
+    "clean": "this",
+    "start": 8.58,
+    "end": 8.7425
+  },
+  {
+    "index": 22,
+    "word": "is",
+    "clean": "is",
+    "start": 8.742500000000001,
+    "end": 8.855000000000002
+  },
+  {
+    "index": 23,
+    "word": "fine",
+    "clean": "fine",
+    "start": 8.855,
+    "end": 9.2425
+  },
+  {
+    "index": 24,
+    "word": "Totally",
+    "clean": "totally",
+    "start": 9.655000000000001,
+    "end": 10.0425
+  },
+  {
+    "index": 25,
+    "word": "fine",
+    "clean": "fine",
+    "start": 10.055000000000001,
+    "end": 10.480000000000002
+  },
+  {
+    "index": 26,
+    "word": "One",
+    "clean": "one",
+    "start": 10.8925,
+    "end": 11.0175
+  },
+  {
+    "index": 27,
+    "word": "percent",
+    "clean": "percent",
+    "start": 11.030000000000001,
+    "end": 11.5425
+  },
+  {
+    "index": 28,
+    "word": "Where",
+    "clean": "where",
+    "start": 11.955,
+    "end": 12.0425
+  },
+  {
+    "index": 29,
+    "word": "is",
+    "clean": "is",
+    "start": 12.0425,
+    "end": 12.105
+  },
+  {
+    "index": 30,
+    "word": "my",
+    "clean": "my",
+    "start": 12.105,
+    "end": 12.205
+  },
+  {
+    "index": 31,
+    "word": "charger",
+    "clean": "charger",
+    "start": 12.217500000000001,
+    "end": 12.767500000000002
+  },
+  {
+    "index": 32,
+    "word": "Couch",
+    "clean": "couch",
+    "start": 13.455,
+    "end": 13.8925
+  },
+  {
+    "index": 33,
+    "word": "No.",
+    "clean": "no",
+    "start": 14.280000000000001,
+    "end": 14.5675
+  },
+  {
+    "index": 34,
+    "word": "Drawer",
+    "clean": "drawer",
+    "start": 14.955,
+    "end": 15.3425
+  },
+  {
+    "index": 35,
+    "word": "No.",
+    "clean": "no",
+    "start": 15.742500000000001,
+    "end": 16.0425
+  },
+  {
+    "index": 36,
+    "word": "The",
+    "clean": "the",
+    "start": 16.43,
+    "end": 16.48
+  },
+  {
+    "index": 37,
+    "word": "kitchen",
+    "clean": "kitchen",
+    "start": 16.4925,
+    "end": 16.8925
+  },
+  {
+    "index": 38,
+    "word": "Why",
+    "clean": "why",
+    "start": 17.33,
+    "end": 17.6175
+  },
+  {
+    "index": 39,
+    "word": "Found",
+    "clean": "found",
+    "start": 18.0425,
+    "end": 18.267500000000002
+  },
+  {
+    "index": 40,
+    "word": "it",
+    "clean": "it",
+    "start": 18.2675,
+    "end": 18.404999999999998
+  },
+  {
+    "index": 41,
+    "word": "Plug",
+    "clean": "plug",
+    "start": 18.8175,
+    "end": 18.967499999999998
+  },
+  {
+    "index": 42,
+    "word": "it",
+    "clean": "it",
+    "start": 18.967499999999998,
+    "end": 19.0175
+  },
+  {
+    "index": 43,
+    "word": "in",
+    "clean": "in",
+    "start": 19.0175,
+    "end": 19.217499999999998
+  },
+  {
+    "index": 44,
+    "word": "Plug",
+    "clean": "plug",
+    "start": 19.6175,
+    "end": 19.7675
+  },
+  {
+    "index": 45,
+    "word": "it",
+    "clean": "it",
+    "start": 19.7675,
+    "end": 19.83
+  },
+  {
+    "index": 46,
+    "word": "in",
+    "clean": "in",
+    "start": 19.83,
+    "end": 20.0175
+  },
+  {
+    "index": 47,
+    "word": "Zero",
+    "clean": "zero",
+    "start": 20.43,
+    "end": 20.78
+  },
+  {
+    "index": 48,
+    "word": "percent",
+    "clean": "percent",
+    "start": 20.779999999999998,
+    "end": 21.33
+  },
+  {
+    "index": 49,
+    "word": "The",
+    "clean": "the",
+    "start": 21.755,
+    "end": 21.805
+  },
+  {
+    "index": 50,
+    "word": "screen",
+    "clean": "screen",
+    "start": 21.8175,
+    "end": 22.154999999999998
+  },
+  {
+    "index": 51,
+    "word": "dies",
+    "clean": "dies",
+    "start": 22.1675,
+    "end": 22.705000000000002
+  },
+  {
+    "index": 52,
+    "word": "Then",
+    "clean": "then",
+    "start": 23.1175,
+    "end": 23.43
+  },
+  {
+    "index": 53,
+    "word": "a",
+    "clean": "a",
+    "start": 23.6925,
+    "end": 23.73
+  },
+  {
+    "index": 54,
+    "word": "spark",
+    "clean": "spark",
+    "start": 23.7425,
+    "end": 24.0425
+  },
+  {
+    "index": 55,
+    "word": "of",
+    "clean": "of",
+    "start": 24.0425,
+    "end": 24.1175
+  },
+  {
+    "index": 56,
+    "word": "hope",
+    "clean": "hope",
+    "start": 24.1175,
+    "end": 24.4175
+  },
+  {
+    "index": 57,
+    "word": "It's",
+    "clean": "its",
+    "start": 24.8175,
+    "end": 24.9175
+  },
+  {
+    "index": 58,
+    "word": "charging",
+    "clean": "charging",
+    "start": 24.93,
+    "end": 25.4425
+  },
+  {
+    "index": 59,
+    "word": "The",
+    "clean": "the",
+    "start": 25.8675,
+    "end": 25.9175
+  },
+  {
+    "index": 60,
+    "word": "lesson",
+    "clean": "lesson",
+    "start": 25.9175,
+    "end": 26.3175
+  },
+  {
+    "index": 61,
+    "word": "Charge",
+    "clean": "charge",
+    "start": 26.717499999999998,
+    "end": 26.967499999999998
+  },
+  {
+    "index": 62,
+    "word": "it",
+    "clean": "it",
+    "start": 26.98,
+    "end": 27.03
+  },
+  {
+    "index": 63,
+    "word": "at",
+    "clean": "at",
+    "start": 27.029999999999998,
+    "end": 27.117499999999996
+  },
+  {
+    "index": 64,
+    "word": "twenty",
+    "clean": "twenty",
+    "start": 27.1175,
+    "end": 27.505
+  },
+  {
+    "index": 65,
+    "word": "You",
+    "clean": "you",
+    "start": 27.9175,
+    "end": 27.98
+  },
+  {
+    "index": 66,
+    "word": "know",
+    "clean": "know",
+    "start": 27.98,
+    "end": 28.13
+  },
+  {
+    "index": 67,
+    "word": "I'm",
+    "clean": "im",
+    "start": 28.13,
+    "end": 28.2925
+  },
+  {
+    "index": 68,
+    "word": "right",
+    "clean": "right",
+    "start": 28.2925,
+    "end": 28.605
+  }
+]

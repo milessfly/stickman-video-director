@@ -1,0 +1,17 @@
+{
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+0%",
+  "leadSec": 0.2,
+  "tailSec": 0.5,
+  "lines": [
+    { "shot": 1, "text": "My phone hits twenty percent. I'll charge it later.", "caption": "My phone hits twenty percent. I'll charge it later." },
+    { "shot": 2, "text": "Ten percent. Still fine. I'm watching one more video.", "caption": "Ten percent. Still fine. I'm watching one more video." },
+    { "shot": 3, "text": "Five percent. Okay... this is fine. Totally fine.", "caption": "Five percent. Okay... this is fine. Totally fine." },
+    { "shot": 4, "text": "One percent?! Where is my charger?!", "caption": "One percent?! Where is my charger?!" },
+    { "shot": 5, "text": "Couch? No. Drawer? No. The kitchen?! Why?!", "caption": "Couch? No. Drawer? No. The kitchen?! Why?!" },
+    { "shot": 6, "text": "Found it. Plug it in. Plug it in!", "caption": "Found it. Plug it in. Plug it in!" },
+    { "shot": 7, "text": "Zero percent. The screen dies.", "caption": "Zero percent. The screen dies." },
+    { "shot": 8, "text": "Then... a spark of hope. It's charging.", "caption": "Then... a spark of hope. It's charging." },
+    { "shot": 9, "text": "The lesson? Charge it at twenty. You know I'm right.", "caption": "The lesson? Charge it at twenty. You know I'm right." }
+  ]
+}

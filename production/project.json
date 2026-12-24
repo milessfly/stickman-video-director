@@ -1,0 +1,1743 @@
+{
+ "version": 1,
+ "style": "B1",
+ "width": 720,
+ "height": 1280,
+ "fps": 30,
+ "voice": {
+  "path": "tts_out/narration.wav",
+  "lead": 0,
+  "tail": 0
+ },
+ "music": {
+  "path": "music/bgm-carefree.mp3",
+  "gain": 0.06
+ },
+ "ambience": [
+  {
+   "path": "sfx/loop_rain.ogg",
+   "start": 0,
+   "end": 29.089375,
+   "gain": 0.045,
+   "loop": true
+  }
+ ],
+ "captions": [
+  {
+   "start": 0.23,
+   "end": 1.805,
+   "text": "My phone hits twenty percent."
+  },
+  {
+   "start": 2.205,
+   "end": 3.055,
+   "text": "I'll charge it later."
+  },
+  {
+   "start": 3.455,
+   "end": 5.255,
+   "text": "Ten percent. Still fine."
+  },
+  {
+   "start": 5.655,
+   "end": 6.705,
+   "text": "I'm watching one more video."
+  },
+  {
+   "start": 7.205,
+   "end": 8.555000000000001,
+   "text": "Five percent. Okay..."
+  },
+  {
+   "start": 8.58,
+   "end": 10.480000000000002,
+   "text": "this is fine. Totally fine."
+  },
+  {
+   "start": 10.8925,
+   "end": 11.5425,
+   "text": "One percent?!"
+  },
+  {
+   "start": 11.955,
+   "end": 12.767500000000002,
+   "text": "Where is my charger?!"
+  },
+  {
+   "start": 13.455,
+   "end": 16.0425,
+   "text": "Couch? No. Drawer? No."
+  },
+  {
+   "start": 16.43,
+   "end": 17.6175,
+   "text": "The kitchen?! Why?!"
+  },
+  {
+   "start": 18.0425,
+   "end": 19.217499999999998,
+   "text": "Found it. Plug it in."
+  },
+  {
+   "start": 19.237499999999997,
+   "end": 19.537499999999998,
+   "text": "Plug it in!"
+  },
+  {
+   "start": 20.43,
+   "end": 22.911,
+   "text": "Zero percent. The screen dies."
+  },
+  {
+   "start": 23.1175,
+   "end": 24.4175,
+   "text": "Then... a spark of hope."
+  },
+  {
+   "start": 24.8175,
+   "end": 25.4425,
+   "text": "It's charging."
+  },
+  {
+   "start": 25.8675,
+   "end": 26.3175,
+   "text": "The lesson?"
+  },
+  {
+   "start": 26.717499999999998,
+   "end": 27.505,
+   "text": "Charge it at twenty."
+  },
+  {
+   "start": 27.9175,
+   "end": 28.605,
+   "text": "You know I'm right."
+  }
+ ],
+ "shots": [
+  {
+   "start": 0,
+   "end": 3.355,
+   "portrait": {
+    "intent": "Heading up top as background, worried character center, phone pops beside hand, battery-20 springs in below on 'twenty', percentage lands under the meter.",
+    "background_ids": [
+     "s1-title"
+    ],
+    "regions": [
+     {
+      "id": "actor-region",
+      "role": "actor",
+      "layer_ids": [
+       "s1-actor"
+      ],
+      "region": {
+       "x": 290,
+       "y": 480,
+       "w": 640,
+       "h": 760
+      },
+      "intent": "Frame the planted character and its whole-body tilt/pose path."
+     },
+     {
+      "id": "props-region",
+      "role": "prop",
+      "layer_ids": [
+       "s1-phone",
+       "s1-battery",
+       "s1-pct"
+      ],
+      "region": {
+       "x": 300,
+       "y": 600,
+       "w": 800,
+       "h": 1079
+      },
+      "intent": "Frame every prop path and its full reveal motion above the caption band."
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "text",
+     "text": "MY PHONE:",
+     "x": 443.44,
+     "y": 250,
+     "size": 84,
+     "bold": true,
+     "color": "#191916",
+     "id": "s1-title"
+    },
+    {
+     "type": "pose",
+     "pose": 0,
+     "x": 330,
+     "y": 520,
+     "w": 560,
+     "id": "s1-actor",
+     "motion": {
+      "role": "actor",
+      "reason": "Leaning worry pose tilts slightly as he dismisses the warning"
+     },
+     "keys": [
+      {
+       "t": 2.73,
+       "angle": 0
+      },
+      {
+       "t": 2.82,
+       "angle": 0.02
+      },
+      {
+       "t": 2.9499999999999997,
+       "angle": -0.02
+      },
+      {
+       "t": 3.08,
+       "angle": 0
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "path": "props/phone.png",
+     "x": 330,
+     "y": 880,
+     "w": 170,
+     "id": "s1-phone",
+     "motion": {
+      "role": "prop",
+      "reason": "The phone pops up on the opening beat and tilts on the spoken word 'later'"
+     },
+     "keys": [
+      {
+       "t": 0.12000000000000001,
+       "alpha": 0,
+       "y": 920
+      },
+      {
+       "t": 0.17,
+       "alpha": 1,
+       "y": 880
+      },
+      {
+       "t": 2.73,
+       "angle": 0
+      },
+      {
+       "t": 2.88,
+       "angle": 0.09
+      },
+      {
+       "t": 3.08,
+       "angle": 0
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "path": "props/battery-20.png",
+     "x": 380,
+     "y": 1240,
+     "w": 520,
+     "id": "s1-battery",
+     "motion": {
+      "role": "prop",
+      "reason": "Battery meter at 20% springs in on the spoken word 'twenty'"
+     },
+     "keys": [
+      {
+       "t": 0.8674999999999999,
+       "alpha": 0,
+       "y": 1290
+      },
+      {
+       "t": 0.9175,
+       "alpha": 1,
+       "y": 1240
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "20%",
+     "x": 593.2,
+     "y": 1560,
+     "size": 60,
+     "bold": true,
+     "color": "#6a994e",
+     "id": "s1-pct",
+     "from": 0.9675
+    }
+   ]
+  },
+  {
+   "start": 3.355,
+   "end": 7.08,
+   "portrait": {
+    "intent": "Same native staging; meter drops to 10 on 'Ten', phone tilts like playing a video on 'watching'.",
+    "background_ids": [
+     "s2-title"
+    ],
+    "regions": [
+     {
+      "id": "actor-region",
+      "role": "actor",
+      "layer_ids": [
+       "s2-actor"
+      ],
+      "region": {
+       "x": 290,
+       "y": 480,
+       "w": 640,
+       "h": 760
+      },
+      "intent": "Frame the planted character and its whole-body tilt/pose path."
+     },
+     {
+      "id": "props-region",
+      "role": "prop",
+      "layer_ids": [
+       "s2-phone",
+       "s2-battery",
+       "s2-pct"
+      ],
+      "region": {
+       "x": 300,
+       "y": 600,
+       "w": 800,
+       "h": 1079
+      },
+      "intent": "Frame every prop path and its full reveal motion above the caption band."
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "text",
+     "text": "STILL FINE.",
+     "x": 399.76,
+     "y": 250,
+     "size": 84,
+     "bold": true,
+     "color": "#191916",
+     "id": "s2-title"
+    },
+    {
+     "type": "pose",
+     "pose": 0,
+     "x": 330,
+     "y": 520,
+     "w": 560,
+     "id": "s2-actor",
+     "motion": {
+      "role": "actor",
+      "reason": "Dismissive shoulder shrug on 'Still fine', then head tilt while 'watching one more video'"
+     },
+     "keys": [
+      {
+       "t": 1.4999999999999996,
+       "angle": 0
+      },
+      {
+       "t": 1.5899999999999996,
+       "angle": 0.02
+      },
+      {
+       "t": 1.7199999999999998,
+       "angle": -0.02
+      },
+      {
+       "t": 1.8499999999999996,
+       "angle": 0
+      },
+      {
+       "t": 3.0025,
+       "angle": 0.018
+      },
+      {
+       "t": 3.1325,
+       "angle": -0.018
+      },
+      {
+       "t": 3.2625,
+       "angle": 0
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "path": "props/phone.png",
+     "x": 330,
+     "y": 880,
+     "w": 170,
+     "id": "s2-phone",
+     "motion": {
+      "role": "prop",
+      "reason": "Phone tilts like playing a video on the spoken word 'watching'"
+     },
+     "keys": [
+      {
+       "t": 2.9125,
+       "angle": 0
+      },
+      {
+       "t": 3.1125000000000003,
+       "angle": -0.12
+      },
+      {
+       "t": 3.4125,
+       "angle": -0.12
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "path": "props/battery-10.png",
+     "x": 380,
+     "y": 1240,
+     "w": 520,
+     "id": "s2-battery",
+     "motion": {
+      "role": "prop",
+      "reason": "Meter drops to 10% exactly on the spoken word 'Ten'"
+     },
+     "keys": [
+      {
+       "t": 0.050000000000000086,
+       "alpha": 0,
+       "y": 1290
+      },
+      {
+       "t": 0.10000000000000009,
+       "alpha": 1,
+       "y": 1240
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "10%",
+     "x": 593.2,
+     "y": 1560,
+     "size": 60,
+     "bold": true,
+     "color": "#6a994e",
+     "id": "s2-pct",
+     "from": 0.15000000000000008,
+     "keys": [
+      {
+       "t": 0.10000000000000007,
+       "alpha": 0,
+       "y": 1590
+      },
+      {
+       "t": 0.15000000000000008,
+       "alpha": 1,
+       "y": 1560
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 7.08,
+   "end": 10.79,
+   "portrait": {
+    "intent": "Meter turns yellow at 5 on 'Five', sweat pops by the head on 'fine', phone trembles on 'Totally'.",
+    "background_ids": [
+     "s3-title"
+    ],
+    "regions": [
+     {
+      "id": "actor-region",
+      "role": "actor",
+      "layer_ids": [
+       "s3-actor",
+       "s3-sweat"
+      ],
+      "region": {
+       "x": 290,
+       "y": 380,
+       "w": 640,
+       "h": 900
+      },
+      "intent": "Frame the leaning figure and the sweat reveal above it."
+     },
+     {
+      "id": "props-region",
+      "role": "prop",
+      "layer_ids": [
+       "s3-phone",
+       "s3-battery",
+       "s3-pct"
+      ],
+      "region": {
+       "x": 300,
+       "y": 600,
+       "w": 800,
+       "h": 1079
+      },
+      "intent": "Frame every prop path and its full reveal motion above the caption band."
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "text",
+     "text": "HMMMM.",
+     "x": 508.96000000000004,
+     "y": 250,
+     "size": 84,
+     "bold": true,
+     "color": "#191916",
+     "id": "s3-title"
+    },
+    {
+     "type": "pose",
+     "pose": 0,
+     "x": 330,
+     "y": 520,
+     "w": 560,
+     "id": "s3-actor",
+     "motion": {
+      "role": "actor",
+      "reason": "Worry deepens: leaning figure tilts as the excuse lands"
+     },
+     "keys": [
+      {
+       "t": 2.575000000000001,
+       "angle": 0
+      },
+      {
+       "t": 2.665000000000001,
+       "angle": 0.025
+      },
+      {
+       "t": 2.795000000000001,
+       "angle": -0.025
+      },
+      {
+       "t": 2.9250000000000007,
+       "angle": 0.025
+      },
+      {
+       "t": 3.055000000000001,
+       "angle": 0
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "path": "props/phone.png",
+     "x": 330,
+     "y": 880,
+     "w": 170,
+     "id": "s3-phone",
+     "motion": {
+      "role": "prop",
+      "reason": "Phone trembles on the denial 'Totally fine'"
+     },
+     "keys": [
+      {
+       "t": 2.575000000000001,
+       "angle": 0
+      },
+      {
+       "t": 2.675000000000001,
+       "angle": 0.05
+      },
+      {
+       "t": 2.7950000000000013,
+       "angle": -0.05
+      },
+      {
+       "t": 2.915000000000001,
+       "angle": 0.03
+      },
+      {
+       "t": 3.035000000000001,
+       "angle": 0
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "path": "props/battery-5.png",
+     "x": 380,
+     "y": 1240,
+     "w": 520,
+     "id": "s3-battery",
+     "motion": {
+      "role": "prop",
+      "reason": "Yellow 5% warning pops exactly on the spoken word 'Five'"
+     },
+     "keys": [
+      {
+       "t": 0.075,
+       "alpha": 0,
+       "y": 1290
+      },
+      {
+       "t": 0.125,
+       "alpha": 1,
+       "y": 1240
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "path": "props/sweat.png",
+     "x": 700,
+     "y": 420,
+     "w": 150,
+     "id": "s3-sweat",
+     "motion": {
+      "role": "prop",
+      "reason": "Sweat drops reveal the fake calm right on the spoken word 'fine'"
+     },
+     "keys": [
+      {
+       "t": 1.6050000000000002,
+       "alpha": 0,
+       "y": 390
+      },
+      {
+       "t": 1.6550000000000002,
+       "alpha": 1,
+       "y": 420
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "5%",
+     "x": 608.8,
+     "y": 1560,
+     "size": 60,
+     "bold": true,
+     "color": "#e8b23b",
+     "id": "s3-pct",
+     "from": 0.175,
+     "keys": [
+      {
+       "t": 0.12499999999999999,
+       "alpha": 0,
+       "y": 1590
+      },
+      {
+       "t": 0.175,
+       "alpha": 1,
+       "y": 1560
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 10.79,
+   "end": 13.283,
+   "portrait": {
+    "intent": "Panic pose swaps in on 'One', red 1% meter pops, phone slips away on 'Where'.",
+    "background_ids": [
+     "s4-title"
+    ],
+    "regions": [
+     {
+      "id": "actor-region",
+      "role": "actor",
+      "layer_ids": [
+       "s4-actor",
+       "s4-actor-calm"
+      ],
+      "region": {
+       "x": 290,
+       "y": 480,
+       "w": 640,
+       "h": 760
+      },
+      "intent": "Frame the calm-to-panic pose swap with its quiver path."
+     },
+     {
+      "id": "props-region",
+      "role": "prop",
+      "layer_ids": [
+       "s4-phone",
+       "s4-battery",
+       "s4-pct"
+      ],
+      "region": {
+       "x": 300,
+       "y": 600,
+       "w": 800,
+       "h": 1079
+      },
+      "intent": "Frame every prop path and its full reveal motion above the caption band."
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "text",
+     "text": "1%?!",
+     "x": 540.16,
+     "y": 250,
+     "size": 96,
+     "bold": true,
+     "color": "#c94a3d",
+     "id": "s4-title"
+    },
+    {
+     "type": "pose",
+     "pose": 0,
+     "x": 330,
+     "y": 520,
+     "w": 560,
+     "id": "s4-actor-calm",
+     "to": 0.10250000000000092
+    },
+    {
+     "type": "pose",
+     "pose": 1,
+     "x": 330,
+     "y": 520,
+     "w": 560,
+     "id": "s4-actor",
+     "motion": {
+      "role": "actor",
+      "reason": "Character swaps to the screaming panic pose exactly on 'One percent' and quivers on 'Where'"
+     },
+     "from": 0.10250000000000092,
+     "keys": [
+      {
+       "t": 1.165000000000001,
+       "angle": 0
+      },
+      {
+       "t": 1.255000000000001,
+       "angle": 0.045
+      },
+      {
+       "t": 1.3850000000000011,
+       "angle": -0.045
+      },
+      {
+       "t": 1.515000000000001,
+       "angle": 0.045
+      },
+      {
+       "t": 1.645000000000001,
+       "angle": -0.045
+      },
+      {
+       "t": 1.775000000000001,
+       "angle": 0
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "path": "props/battery-1.png",
+     "x": 380,
+     "y": 1240,
+     "w": 520,
+     "id": "s4-battery",
+     "motion": {
+      "role": "prop",
+      "reason": "Red 1% meter springs in on the spoken word 'One'"
+     },
+     "keys": [
+      {
+       "t": 0.05250000000000092,
+       "alpha": 0,
+       "y": 1290
+      },
+      {
+       "t": 0.10250000000000092,
+       "alpha": 1,
+       "y": 1240
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "path": "props/phone.png",
+     "x": 860,
+     "y": 640,
+     "w": 230,
+     "id": "s4-phone",
+     "motion": {
+      "role": "prop",
+      "reason": "Phone slips from the hand on the panicked 'Where'"
+     },
+     "to": 1.465000000000001,
+     "keys": [
+      {
+       "t": 1.165000000000001,
+       "alpha": 1,
+       "y": 640
+      },
+      {
+       "t": 1.3250000000000008,
+       "alpha": 0,
+       "y": 760
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "1%",
+     "x": 608.8,
+     "y": 1560,
+     "size": 60,
+     "bold": true,
+     "color": "#c94a3d",
+     "id": "s4-pct",
+     "from": 0.1525000000000009,
+     "keys": [
+      {
+       "t": 0.10250000000000091,
+       "alpha": 0,
+       "y": 1590
+      },
+      {
+       "t": 0.1525000000000009,
+       "alpha": 1,
+       "y": 1560
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 13.283,
+   "end": 17.937,
+   "portrait": {
+    "intent": "Vertical search ladder: three location labels pop top to bottom on their spoken words, arrow swings down the ladder, searching character at the bottom.",
+    "background_ids": [
+     "s5-title"
+    ],
+    "regions": [
+     {
+      "id": "info-region",
+      "role": "information",
+      "layer_ids": [
+       "s5-l1",
+       "s5-couch",
+       "s5-l2",
+       "s5-drawer",
+       "s5-l3",
+       "s5-kitchen",
+       "s5-arrow"
+      ],
+      "region": {
+       "x": 440,
+       "y": 300,
+       "w": 680,
+       "h": 820
+      },
+      "intent": "Frame the three labels and the swinging arrow with complete paths."
+     },
+     {
+      "id": "actor-region",
+      "role": "actor",
+      "layer_ids": [
+       "s5-actor"
+      ],
+      "region": {
+       "x": 400,
+       "y": 1080,
+       "w": 480,
+       "h": 599
+      },
+      "intent": "Frame the searching figure's tilt path above the caption band."
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "text",
+     "text": "THE SEARCH",
+     "x": 421.6,
+     "y": 250,
+     "size": 84,
+     "bold": true,
+     "color": "#191916",
+     "id": "s5-title"
+    },
+    {
+     "type": "pose",
+     "pose": 0,
+     "x": 420,
+     "y": 1120,
+     "w": 420,
+     "id": "s5-actor",
+     "motion": {
+      "role": "actor",
+      "reason": "Searching figure tilts toward each failed location"
+     },
+     "keys": [
+      {
+       "t": 0.1720000000000006,
+       "angle": -0.06
+      },
+      {
+       "t": 1.6720000000000006,
+       "angle": 0.04
+      },
+      {
+       "t": 3.2095000000000002,
+       "angle": -0.08
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Couch? No.",
+     "x": 478.79999999999995,
+     "y": 380,
+     "size": 62,
+     "bold": true,
+     "color": "#191916",
+     "id": "s5-l1",
+     "from": 0.1720000000000006,
+     "keys": [
+      {
+       "t": 0.1220000000000006,
+       "alpha": 0,
+       "y": 416
+      },
+      {
+       "t": 0.1720000000000006,
+       "alpha": 1,
+       "y": 380
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "path": "props/couch.png",
+     "x": 850,
+     "y": 320,
+     "w": 190,
+     "id": "s5-couch",
+     "motion": {
+      "role": "prop",
+      "reason": "The searched couch pops beside its label on the spoken word 'Couch'"
+     },
+     "keys": [
+      {
+       "t": 0.1220000000000006,
+       "alpha": 0,
+       "y": 356
+      },
+      {
+       "t": 0.1720000000000006,
+       "alpha": 1,
+       "y": 320
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Drawer? No.",
+     "x": 462.68,
+     "y": 640,
+     "size": 62,
+     "bold": true,
+     "color": "#191916",
+     "id": "s5-l2",
+     "from": 1.6720000000000006,
+     "keys": [
+      {
+       "t": 1.6220000000000006,
+       "alpha": 0,
+       "y": 676
+      },
+      {
+       "t": 1.6720000000000006,
+       "alpha": 1,
+       "y": 640
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "path": "props/drawer.png",
+     "x": 860,
+     "y": 580,
+     "w": 170,
+     "id": "s5-drawer",
+     "motion": {
+      "role": "prop",
+      "reason": "The searched drawer pops beside its label on the spoken word 'Drawer'"
+     },
+     "keys": [
+      {
+       "t": 1.6220000000000006,
+       "alpha": 0,
+       "y": 616
+      },
+      {
+       "t": 1.6720000000000006,
+       "alpha": 1,
+       "y": 580
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "KITCHEN?!",
+     "x": 457.48,
+     "y": 900,
+     "size": 78,
+     "bold": true,
+     "color": "#c94a3d",
+     "id": "s5-l3",
+     "from": 3.2095000000000002,
+     "keys": [
+      {
+       "t": 3.1595000000000004,
+       "alpha": 0,
+       "y": 940
+      },
+      {
+       "t": 3.2095000000000002,
+       "alpha": 1,
+       "y": 900
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "path": "props/kitchen.png",
+     "x": 850,
+     "y": 830,
+     "w": 200,
+     "id": "s5-kitchen",
+     "motion": {
+      "role": "prop",
+      "reason": "The absurd kitchen reveal pops beside the red label on the spoken word 'kitchen'"
+     },
+     "keys": [
+      {
+       "t": 3.1595000000000004,
+       "alpha": 0,
+       "y": 870
+      },
+      {
+       "t": 3.2095000000000002,
+       "alpha": 1,
+       "y": 830
+      }
+     ]
+    },
+    {
+     "type": "arrow",
+     "x": 1000,
+     "y": 400,
+     "w": 110,
+     "id": "s5-arrow",
+     "motion": {
+      "role": "information",
+      "reason": "The pointer arrow swings down the ladder following the failed search"
+     },
+     "keys": [
+      {
+       "t": 0.1720000000000006,
+       "angle": 0.9,
+       "y": 400
+      },
+      {
+       "t": 1.6720000000000006,
+       "angle": 0.6,
+       "y": 660
+      },
+      {
+       "t": 3.2095000000000002,
+       "angle": 1.2,
+       "y": 920
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 17.937,
+   "end": 20.327,
+   "portrait": {
+    "intent": "Charger pops on 'Found', travels to the phone and connects on 'Plug it in'; charging meter lands on the final 'in!'.",
+    "background_ids": [
+     "s6-title"
+    ],
+    "regions": [
+     {
+      "id": "actor-region",
+      "role": "actor",
+      "layer_ids": [
+       "s6-actor"
+      ],
+      "region": {
+       "x": 290,
+       "y": 480,
+       "w": 640,
+       "h": 760
+      },
+      "intent": "Frame the planted character and its whole-body tilt/pose path."
+     },
+     {
+      "id": "props-region",
+      "role": "prop",
+      "layer_ids": [
+       "s6-phone",
+       "s6-charger",
+       "s6-battery"
+      ],
+      "region": {
+       "x": 100,
+       "y": 560,
+       "w": 970,
+       "h": 1119
+      },
+      "intent": "Frame the charger travel path, the plug contact and the charging meter."
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "text",
+     "text": "FOUND IT!",
+     "x": 443.44,
+     "y": 250,
+     "size": 84,
+     "bold": true,
+     "color": "#6a994e",
+     "id": "s6-title"
+    },
+    {
+     "type": "pose",
+     "pose": 0,
+     "x": 330,
+     "y": 520,
+     "w": 560,
+     "id": "s6-actor",
+     "motion": {
+      "role": "actor",
+      "reason": "Relieved lean forward as the charger connects"
+     },
+     "keys": [
+      {
+       "t": 0.8804999999999978,
+       "angle": 0
+      },
+      {
+       "t": 1.1304999999999978,
+       "angle": -0.05
+      },
+      {
+       "t": 1.480499999999998,
+       "angle": 0
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "path": "props/phone.png",
+     "x": 800,
+     "y": 620,
+     "w": 260,
+     "id": "s6-phone"
+    },
+    {
+     "type": "image",
+     "path": "props/charger.png",
+     "x": 300,
+     "y": 940,
+     "w": 420,
+     "id": "s6-charger",
+     "motion": {
+      "role": "prop",
+      "reason": "Charger pops on 'Found' then physically travels to the phone and plugs in on 'Plug it in'"
+     },
+     "keys": [
+      {
+       "t": 0.05549999999999926,
+       "alpha": 0,
+       "y": 986
+      },
+      {
+       "t": 0.10549999999999926,
+       "alpha": 1,
+       "y": 940
+      },
+      {
+       "t": 0.8804999999999978,
+       "x": 300,
+       "y": 940,
+       "angle": 0.5
+      },
+      {
+       "t": 1.3304999999999978,
+       "x": 600,
+       "y": 740,
+       "angle": 0.12
+      },
+      {
+       "t": 1.5804999999999978,
+       "x": 640,
+       "y": 720,
+       "angle": 0
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "path": "props/battery-charging.png",
+     "x": 380,
+     "y": 1240,
+     "w": 520,
+     "id": "s6-battery",
+     "motion": {
+      "role": "prop",
+      "reason": "Charging meter with bolt lands on the final 'in!'"
+     },
+     "keys": [
+      {
+       "t": 1.842999999999997,
+       "alpha": 0,
+       "y": 1290
+      },
+      {
+       "t": 1.8929999999999971,
+       "alpha": 1,
+       "y": 1240
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 20.327,
+   "end": 23.015,
+   "portrait": {
+    "intent": "Deflated pose settles on 'Zero', dead phone swap on 'dies', empty gray meter holds the grief.",
+    "background_ids": [
+     "s7-title"
+    ],
+    "regions": [
+     {
+      "id": "actor-region",
+      "role": "actor",
+      "layer_ids": [
+       "s7-actor"
+      ],
+      "region": {
+       "x": 290,
+       "y": 480,
+       "w": 640,
+       "h": 760
+      },
+      "intent": "Frame the planted character and its whole-body tilt/pose path."
+     },
+     {
+      "id": "props-region",
+      "role": "prop",
+      "layer_ids": [
+       "s7-phone-alive",
+       "s7-phone",
+       "s7-battery"
+      ],
+      "region": {
+       "x": 300,
+       "y": 580,
+       "w": 800,
+       "h": 1099
+      },
+      "intent": "Frame every prop path and its full reveal motion above the caption band."
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "text",
+     "text": "0%...",
+     "x": 530.8,
+     "y": 250,
+     "size": 84,
+     "bold": true,
+     "color": "#191916",
+     "id": "s7-title"
+    },
+    {
+     "type": "pose",
+     "pose": 2,
+     "x": 330,
+     "y": 520,
+     "w": 560,
+     "id": "s7-actor",
+     "motion": {
+      "role": "actor",
+      "reason": "Deflated hand-on-cheek pose settles on the spoken 'Zero'"
+     },
+     "keys": [
+      {
+       "t": 0.05299999999999798,
+       "alpha": 0,
+       "y": 550
+      },
+      {
+       "t": 0.10299999999999798,
+       "alpha": 1,
+       "y": 520
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "path": "props/phone.png",
+     "x": 800,
+     "y": 620,
+     "w": 260,
+     "id": "s7-phone-alive",
+     "to": 1.8404999999999987
+    },
+    {
+     "type": "image",
+     "path": "props/phone-dead.png",
+     "x": 800,
+     "y": 620,
+     "w": 260,
+     "id": "s7-phone",
+     "motion": {
+      "role": "prop",
+      "reason": "Screen dies to black exactly on the spoken word 'dies'"
+     },
+     "from": 1.8404999999999987,
+     "keys": [
+      {
+       "t": 1.8404999999999987,
+       "alpha": 0.2,
+       "y": 640
+      },
+      {
+       "t": 2.0904999999999987,
+       "alpha": 1,
+       "y": 620
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "path": "props/battery-0.png",
+     "x": 380,
+     "y": 1240,
+     "w": 520,
+     "id": "s7-battery",
+     "motion": {
+      "role": "prop",
+      "reason": "Empty gray meter pops on the spoken 'Zero'"
+     },
+     "keys": [
+      {
+       "t": 0.05299999999999798,
+       "alpha": 0,
+       "y": 1290
+      },
+      {
+       "t": 0.10299999999999798,
+       "alpha": 1,
+       "y": 1240
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 23.015,
+   "end": 25.761,
+   "portrait": {
+    "intent": "Relief pose returns on 'Then', phone brightens on 'spark', charging bolt meter springs in on 'charging'.",
+    "background_ids": [
+     "s8-title"
+    ],
+    "regions": [
+     {
+      "id": "actor-region",
+      "role": "actor",
+      "layer_ids": [
+       "s8-actor"
+      ],
+      "region": {
+       "x": 290,
+       "y": 480,
+       "w": 640,
+       "h": 760
+      },
+      "intent": "Frame the planted character and its whole-body tilt/pose path."
+     },
+     {
+      "id": "props-region",
+      "role": "prop",
+      "layer_ids": [
+       "s8-phone",
+       "s8-battery"
+      ],
+      "region": {
+       "x": 300,
+       "y": 580,
+       "w": 800,
+       "h": 1099
+      },
+      "intent": "Frame every prop path and its full reveal motion above the caption band."
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "text",
+     "text": "WAIT.",
+     "x": 530.8,
+     "y": 250,
+     "size": 84,
+     "bold": true,
+     "color": "#6a994e",
+     "id": "s8-title"
+    },
+    {
+     "type": "pose",
+     "pose": 0,
+     "x": 330,
+     "y": 520,
+     "w": 560,
+     "id": "s8-actor",
+     "motion": {
+      "role": "actor",
+      "reason": "Hopeful lean back toward the phone on 'Then'"
+     },
+     "from": 0.08,
+     "keys": [
+      {
+       "t": 0.7274999999999991,
+       "angle": 0
+      },
+      {
+       "t": 0.9274999999999991,
+       "angle": 0.06
+      },
+      {
+       "t": 1.177499999999999,
+       "angle": 0
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "path": "props/phone.png",
+     "x": 800,
+     "y": 620,
+     "w": 260,
+     "id": "s8-phone",
+     "motion": {
+      "role": "prop",
+      "reason": "Phone revives: brightens on the 'spark of hope'"
+     },
+     "keys": [
+      {
+       "t": 0.7274999999999991,
+       "alpha": 0.3
+      },
+      {
+       "t": 1.0274999999999992,
+       "alpha": 1
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "path": "props/battery-charging.png",
+     "x": 380,
+     "y": 1240,
+     "w": 520,
+     "id": "s8-battery",
+     "motion": {
+      "role": "prop",
+      "reason": "Charging bolt meter springs in on the spoken word 'charging'"
+     },
+     "keys": [
+      {
+       "t": 1.864999999999999,
+       "alpha": 0,
+       "y": 1290
+      },
+      {
+       "t": 1.9149999999999991,
+       "alpha": 1,
+       "y": 1240
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "start": 25.761,
+   "end": 29.089375,
+   "portrait": {
+    "intent": "Lesson heading pops on 'lesson', underline draws under it, deadpan character holds, green 20% meter returns on 'twenty'.",
+    "background_ids": [],
+    "regions": [
+     {
+      "id": "heading-region",
+      "role": "information",
+      "layer_ids": [
+       "s9-title",
+       "s9-underline"
+      ],
+      "region": {
+       "x": 380,
+       "y": 240,
+       "w": 520,
+       "h": 180
+      },
+      "intent": "Frame the lesson heading pop and its self-drawing underline."
+     },
+     {
+      "id": "actor-region",
+      "role": "actor",
+      "layer_ids": [
+       "s9-actor"
+      ],
+      "region": {
+       "x": 380,
+       "y": 580,
+       "w": 560,
+       "h": 780
+      },
+      "intent": "Frame the deadpan hold with its small closing tilt."
+     },
+     {
+      "id": "props-region",
+      "role": "prop",
+      "layer_ids": [
+       "s9-battery"
+      ],
+      "region": {
+       "x": 360,
+       "y": 1200,
+       "w": 560,
+       "h": 479
+      },
+      "intent": "Frame the returning green meter above the caption band."
+     }
+    ]
+   },
+   "layers": [
+    {
+     "type": "text",
+     "text": "THE LESSON:",
+     "x": 399.76,
+     "y": 250,
+     "size": 84,
+     "bold": true,
+     "color": "#191916",
+     "id": "s9-title",
+     "from": 0.1565000000000012,
+     "keys": [
+      {
+       "t": 0.10650000000000119,
+       "alpha": 0,
+       "y": 284
+      },
+      {
+       "t": 0.1565000000000012,
+       "alpha": 1,
+       "y": 250
+      }
+     ]
+    },
+    {
+     "type": "underline",
+     "x": 399.76,
+     "y": 360,
+     "w": 480,
+     "id": "s9-underline",
+     "motion": {
+      "role": "information",
+      "reason": "Hand-drawn underline draws itself under the lesson heading"
+     },
+     "from": 0.3065000000000012,
+     "keys": [
+      {
+       "t": 0.3065000000000012,
+       "progress": 0
+      },
+      {
+       "t": 0.7065000000000012,
+       "progress": 1
+      }
+     ]
+    },
+    {
+     "type": "pose",
+     "pose": 2,
+     "x": 400,
+     "y": 620,
+     "w": 500,
+     "id": "s9-actor",
+     "motion": {
+      "role": "actor",
+      "reason": "Deadpan side-eye hold; small tilt on the final word 'right'"
+     },
+     "keys": [
+      {
+       "t": 2.128375000000001,
+       "angle": 0
+      },
+      {
+       "t": 2.628375000000001,
+       "angle": 0.03
+      }
+     ]
+    },
+    {
+     "type": "image",
+     "path": "props/battery-20.png",
+     "x": 380,
+     "y": 1240,
+     "w": 520,
+     "id": "s9-battery",
+     "motion": {
+      "role": "prop",
+      "reason": "Green 20% meter returns on the spoken word 'twenty'"
+     },
+     "keys": [
+      {
+       "t": 1.3065000000000004,
+       "alpha": 0,
+       "y": 1290
+      },
+      {
+       "t": 1.3565000000000005,
+       "alpha": 1,
+       "y": 1240
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "kind": "file",
+   "path": "sfx/click_001.ogg",
+   "time": 0.37,
+   "gain": 0.2
+  },
+  {
+   "kind": "file",
+   "path": "sfx/lowDown.ogg",
+   "time": 3.455,
+   "gain": 0.24
+  },
+  {
+   "kind": "file",
+   "path": "sfx/lowDown.ogg",
+   "time": 7.205,
+   "gain": 0.26
+  },
+  {
+   "kind": "file",
+   "path": "sfx/boing.flac",
+   "time": 9.655000000000001,
+   "gain": 0.22
+  },
+  {
+   "kind": "file",
+   "path": "sfx/error_001.ogg",
+   "time": 6.055,
+   "gain": 0.24
+  },
+  {
+   "kind": "file",
+   "path": "sfx/bung_01.mp3",
+   "time": 14.005,
+   "gain": 0.23
+  },
+  {
+   "kind": "file",
+   "path": "sfx/bing_01_0.mp3",
+   "time": 15.505,
+   "gain": 0.21
+  },
+  {
+   "kind": "file",
+   "path": "sfx/error_001.ogg",
+   "time": 16.4925,
+   "gain": 0.24
+  },
+  {
+   "kind": "file",
+   "path": "sfx/swish-1.wav",
+   "time": 18.0425,
+   "gain": 0.22
+  },
+  {
+   "kind": "file",
+   "path": "sfx/powerUp1.ogg",
+   "time": 19.3175,
+   "gain": 0.24
+  },
+  {
+   "kind": "file",
+   "path": "sfx/lowDown.ogg",
+   "time": 22.1675,
+   "gain": 0.26
+  },
+  {
+   "kind": "file",
+   "path": "sfx/bing_01_0.mp3",
+   "time": 24.1425,
+   "gain": 0.21
+  },
+  {
+   "kind": "pop",
+   "time": 0.9175,
+   "gain": 0.18
+  }
+ ],
+ "portrait": {
+  "safe_area": {
+   "left": 0.06,
+   "right": 0.12,
+   "top": 0.08,
+   "bottom": 0.18
+  }
+ },
+ "reference_review": {
+  "author_id": "milessfly-agent",
+  "capability": {
+   "mode": "limited",
+   "environment": "GitHub Actions ubuntu-latest (headless render); encoded-frame review in sandbox",
+   "limitations": [
+    {
+     "capability": "macOS Chalkboard hand-lettering font (B1 default caption face)",
+     "observed": "Decoded frames at 2.5s and 12.2s: bundled OFL Comic Neue Regular/Bold covers every Latin glyph; no missing-glyph boxes; lettering rounded, upright, gray, one line",
+     "impact": "Letterforms differ from the approved Chalkboard baseline; hierarchy, readability and caption treatment preserved"
+    },
+    {
+     "capability": "Image-generation API for story plates and props",
+     "observed": "All props authored procedurally in Python (phone, five battery states, charger, couch, drawer, kitchen, sweat); alpha contact verified in encoded frames",
+     "impact": "Props are code-drawn rather than model-painted; ink weight and accent palette kept within the B1 visual language"
+    },
+    {
+     "capability": "Bundled pose-atlas figure proportions",
+     "observed": "Atlas poses are the skill's approved implementation; encoded figures measure about 2.5 heads tall with tucked legs",
+     "impact": "Silhouette differs from the 4-4.5-head generated-asset guide; identity features (tufts, oval eyes, lean) preserved"
+    },
+    {
+     "capability": "Live phone-size playback review",
+     "observed": "Review used the encoded 720x1280 MP4: contact sheet at thumbnail scale, full-size frame reads, ffprobe duration and volumedetect decode",
+     "impact": "Phone-chrome overlap assessed against default safe-area fractions only, not a real device UI"
+    }
+   ]
+  }
+ }
+}

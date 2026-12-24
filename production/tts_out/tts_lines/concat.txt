@@ -1,0 +1,3 @@
+file 'lead.wav'
+file 'continuous_trimmed.wav'
+file 'tail.wav'

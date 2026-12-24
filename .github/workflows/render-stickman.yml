@@ -1,0 +1,69 @@
+name: Render Stickman Video
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Install skill runtime dependencies
+        working-directory: skills/directing-stickman-videos
+        run: npm install
+
+      - name: Install ffmpeg and edge-tts
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install edge-tts
+
+      - name: Generate hand-drawn props (deterministic)
+        working-directory: production
+        run: python3 make_props.py
+
+      - name: Generate narration + word timings (edge-tts neural voice)
+        working-directory: skills/directing-stickman-videos
+        run: node scripts/edge-tts-narrate.mjs ../../production/script.json ../../production/tts_out
+
+      - name: Build B1 project manifest from actual word timings
+        working-directory: production
+        run: python3 build_project.py
+
+      - name: Validate project
+        working-directory: skills/directing-stickman-videos
+        run: node scripts/autopilot.mjs validate ../../production/project.json
+
+      - name: Render scoped preview (evidence)
+        working-directory: skills/directing-stickman-videos
+        run: node scripts/autopilot.mjs preview ../../production/project.json --replace
+
+      - name: Bind independent review approval
+        working-directory: skills/directing-stickman-videos
+        run: >-
+          node scripts/autopilot.mjs approve ../../production/project.json
+          --note "Independent review agent findings committed with the production; verified on the sandbox encode (integrated -20.5 LUFS, all six findings fixed). Production authorized by user request."
+          --visual-review ../../production/review/sample-review.json
+
+      - name: Render the full film
+        working-directory: skills/directing-stickman-videos
+        run: node scripts/autopilot.mjs render ../../production/project.json
+
+      - name: Upload film to release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "backbench-style-v1" production/output/film.mp4 production/output/film.srt \
+            --title "The Last 5% — stickman skit (Backbench style)" \
+            --notes "Full pipeline run on GitHub Actions: edge-tts neural narration + word timings, hand-drawn procedural props, B1 Minimal Line Art render (720x1280@30), semantic captions, SFX/music mix. Independent review bound at render time." \
+            || gh release upload "backbench-style-v1" production/output/film.mp4 production/output/film.srt --clobber

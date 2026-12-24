@@ -1,0 +1,347 @@
+[
+  {
+    "word": "My",
+    "offsetSec": 0.1,
+    "durSec": 0.1375
+  },
+  {
+    "word": "phone",
+    "offsetSec": 0.2375,
+    "durSec": 0.325
+  },
+  {
+    "word": "hits",
+    "offsetSec": 0.575,
+    "durSec": 0.2125
+  },
+  {
+    "word": "twenty",
+    "offsetSec": 0.7875,
+    "durSec": 0.3375
+  },
+  {
+    "word": "percent",
+    "offsetSec": 1.125,
+    "durSec": 0.55
+  },
+  {
+    "word": "I'll",
+    "offsetSec": 2.075,
+    "durSec": 0.1125
+  },
+  {
+    "word": "charge",
+    "offsetSec": 2.1875,
+    "durSec": 0.3125
+  },
+  {
+    "word": "it",
+    "offsetSec": 2.5125,
+    "durSec": 0.075
+  },
+  {
+    "word": "later",
+    "offsetSec": 2.6,
+    "durSec": 0.325
+  },
+  {
+    "word": "Ten",
+    "offsetSec": 3.325,
+    "durSec": 0.2
+  },
+  {
+    "word": "percent",
+    "offsetSec": 3.525,
+    "durSec": 0.55
+  },
+  {
+    "word": "Still",
+    "offsetSec": 4.475,
+    "durSec": 0.2375
+  },
+  {
+    "word": "fine",
+    "offsetSec": 4.725,
+    "durSec": 0.4
+  },
+  {
+    "word": "I'm",
+    "offsetSec": 5.525,
+    "durSec": 0.1
+  },
+  {
+    "word": "watching",
+    "offsetSec": 5.625,
+    "durSec": 0.3
+  },
+  {
+    "word": "one",
+    "offsetSec": 5.925,
+    "durSec": 0.075
+  },
+  {
+    "word": "more",
+    "offsetSec": 6.0,
+    "durSec": 0.1375
+  },
+  {
+    "word": "video",
+    "offsetSec": 6.1375,
+    "durSec": 0.4375
+  },
+  {
+    "word": "Five",
+    "offsetSec": 7.075,
+    "durSec": 0.2
+  },
+  {
+    "word": "percent",
+    "offsetSec": 7.275,
+    "durSec": 0.5
+  },
+  {
+    "word": "Okay",
+    "offsetSec": 8.175,
+    "durSec": 0.25
+  },
+  {
+    "word": "this",
+    "offsetSec": 8.45,
+    "durSec": 0.1625
+  },
+  {
+    "word": "is",
+    "offsetSec": 8.6125,
+    "durSec": 0.1125
+  },
+  {
+    "word": "fine",
+    "offsetSec": 8.725,
+    "durSec": 0.3875
+  },
+  {
+    "word": "Totally",
+    "offsetSec": 9.525,
+    "durSec": 0.3875
+  },
+  {
+    "word": "fine",
+    "offsetSec": 9.925,
+    "durSec": 0.425
+  },
+  {
+    "word": "One",
+    "offsetSec": 10.7625,
+    "durSec": 0.125
+  },
+  {
+    "word": "percent",
+    "offsetSec": 10.9,
+    "durSec": 0.5125
+  },
+  {
+    "word": "Where",
+    "offsetSec": 11.825,
+    "durSec": 0.0875
+  },
+  {
+    "word": "is",
+    "offsetSec": 11.9125,
+    "durSec": 0.0625
+  },
+  {
+    "word": "my",
+    "offsetSec": 11.975,
+    "durSec": 0.1
+  },
+  {
+    "word": "charger",
+    "offsetSec": 12.0875,
+    "durSec": 0.55
+  },
+  {
+    "word": "Couch",
+    "offsetSec": 13.325,
+    "durSec": 0.4375
+  },
+  {
+    "word": "No.",
+    "offsetSec": 14.15,
+    "durSec": 0.2875
+  },
+  {
+    "word": "Drawer",
+    "offsetSec": 14.825,
+    "durSec": 0.3875
+  },
+  {
+    "word": "No.",
+    "offsetSec": 15.6125,
+    "durSec": 0.3
+  },
+  {
+    "word": "The",
+    "offsetSec": 16.3,
+    "durSec": 0.05
+  },
+  {
+    "word": "kitchen",
+    "offsetSec": 16.3625,
+    "durSec": 0.4
+  },
+  {
+    "word": "Why",
+    "offsetSec": 17.2,
+    "durSec": 0.2875
+  },
+  {
+    "word": "Found",
+    "offsetSec": 17.9125,
+    "durSec": 0.225
+  },
+  {
+    "word": "it",
+    "offsetSec": 18.1375,
+    "durSec": 0.1375
+  },
+  {
+    "word": "Plug",
+    "offsetSec": 18.6875,
+    "durSec": 0.15
+  },
+  {
+    "word": "it",
+    "offsetSec": 18.8375,
+    "durSec": 0.05
+  },
+  {
+    "word": "in",
+    "offsetSec": 18.8875,
+    "durSec": 0.2
+  },
+  {
+    "word": "Plug",
+    "offsetSec": 19.4875,
+    "durSec": 0.15
+  },
+  {
+    "word": "it",
+    "offsetSec": 19.6375,
+    "durSec": 0.0625
+  },
+  {
+    "word": "in",
+    "offsetSec": 19.7,
+    "durSec": 0.1875
+  },
+  {
+    "word": "Zero",
+    "offsetSec": 20.3,
+    "durSec": 0.35
+  },
+  {
+    "word": "percent",
+    "offsetSec": 20.65,
+    "durSec": 0.55
+  },
+  {
+    "word": "The",
+    "offsetSec": 21.625,
+    "durSec": 0.05
+  },
+  {
+    "word": "screen",
+    "offsetSec": 21.6875,
+    "durSec": 0.3375
+  },
+  {
+    "word": "dies",
+    "offsetSec": 22.0375,
+    "durSec": 0.5375
+  },
+  {
+    "word": "Then",
+    "offsetSec": 22.9875,
+    "durSec": 0.3125
+  },
+  {
+    "word": "a",
+    "offsetSec": 23.5625,
+    "durSec": 0.0375
+  },
+  {
+    "word": "spark",
+    "offsetSec": 23.6125,
+    "durSec": 0.3
+  },
+  {
+    "word": "of",
+    "offsetSec": 23.9125,
+    "durSec": 0.075
+  },
+  {
+    "word": "hope",
+    "offsetSec": 23.9875,
+    "durSec": 0.3
+  },
+  {
+    "word": "It's",
+    "offsetSec": 24.6875,
+    "durSec": 0.1
+  },
+  {
+    "word": "charging",
+    "offsetSec": 24.8,
+    "durSec": 0.5125
+  },
+  {
+    "word": "The",
+    "offsetSec": 25.7375,
+    "durSec": 0.05
+  },
+  {
+    "word": "lesson",
+    "offsetSec": 25.7875,
+    "durSec": 0.4
+  },
+  {
+    "word": "Charge",
+    "offsetSec": 26.5875,
+    "durSec": 0.25
+  },
+  {
+    "word": "it",
+    "offsetSec": 26.85,
+    "durSec": 0.05
+  },
+  {
+    "word": "at",
+    "offsetSec": 26.9,
+    "durSec": 0.0875
+  },
+  {
+    "word": "twenty",
+    "offsetSec": 26.9875,
+    "durSec": 0.3875
+  },
+  {
+    "word": "You",
+    "offsetSec": 27.7875,
+    "durSec": 0.0625
+  },
+  {
+    "word": "know",
+    "offsetSec": 27.85,
+    "durSec": 0.15
+  },
+  {
+    "word": "I'm",
+    "offsetSec": 28.0,
+    "durSec": 0.1625
+  },
+  {
+    "word": "right",
+    "offsetSec": 28.1625,
+    "durSec": 0.3125
+  }
+]
