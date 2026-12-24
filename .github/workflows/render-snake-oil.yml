@@ -22,14 +22,14 @@ jobs:
           python3 -B run.py render . --ratio 9:16 --trusted-code --output outputs/render-final
       - name: Verify the encode
         run: |
-          ffprobe -v error -show_entries format=duration -of csv=p=0 film/outputs/render-final/render.mp4
-          ffprobe -v error -show_entries stream=codec_name,width,height -of csv=p=0 film/outputs/render-final/render.mp4
+          ffprobe -v error -show_entries format=duration -of csv=p=0 film/outputs/render-final/preview.mp4
+          ffprobe -v error -show_entries stream=codec_name,width,height -of csv=p=0 film/outputs/render-final/preview.mp4
       - name: Upload to release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           cd film
-          gh release create snake-oil-v1 outputs/render-final/render.mp4 \
+          gh release create snake-oil-v1 outputs/render-final/preview.mp4 \
             --title "How Snake Oil Fooled America - B6 stickman film" \
             --notes "Full 56s painted-world film rendered on GitHub Actions with the B6 production engine (720x1280, h264+aac, burned captions)." || \
-          gh release upload snake-oil-v1 outputs/render-final/render.mp4 --clobber
+          gh release upload snake-oil-v1 outputs/render-final/preview.mp4 --clobber
