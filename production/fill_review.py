@@ -164,6 +164,34 @@ SHOTS = {
     }),
 }
 
+SHOTS["shot-6"] = (20.327, 23.015, {
+    "drawing_character": (21.0, "Slumped deflated pose with hand propped on cheek; consistent ink."),
+    "semantic_acting": (21.0, "Deflated pose settles on 'Zero'; dark screen swap exactly on 'dies' (22.5s)."),
+    "contact_continuity": (22.6, "Phone swap alive->dead clean; no residue."),
+    "composition_evidence": (21.5, "'0%...' heading; empty outline-only meter; dead phone."),
+    "typography_captions": (22.6, "Cue 'Zero percent. The screen dies.' single-line; timing verified."),
+    "timing_pacing": (22.6, "Pop on 'Zero', swap on 'dies'; no >2.5s stillness."),
+    "sound": (20.5, "lowDown on 'dies' under voice; bed continuous."),
+})
+SHOTS["shot-7"] = (23.015, 25.761, {
+    "drawing_character": (24.9, "Reaching/straining pose toward the dark phone; hope/urgency readable."),
+    "semantic_acting": (24.9, "'WAIT.' heading pops on 'Then'; phone brightens on 'spark'; charging meter springs on 'charging'."),
+    "contact_continuity": (24.9, "Phone brightens in place (alpha+y reveal); no teleport."),
+    "composition_evidence": (24.9, "Green 'WAIT.' heading; lit phone; charging meter with bolt."),
+    "typography_captions": (24.5, "Cues 'Then... a spark of hope.' / 'It's charging.' single-line."),
+    "timing_pacing": (25.1, "Reveal beats follow speech; no >2.5s stillness."),
+    "sound": (23.8, "bing on 'spark'; bed continuous."),
+})
+SHOTS["shot-8"] = (25.761, 29.089375, {
+    "drawing_character": (27.3, "Weary deadpan propped pose holds the ending; consistent ink."),
+    "semantic_acting": (27.3, "'THE LESSON:' pops on 'lesson'; underline drawn on 'twenty'; green meter returns; final hold clean at 28.9s."),
+    "contact_continuity": (26.1, "Underline draws progressively (progress keys); meter pop on the spoken word."),
+    "composition_evidence": (28.0, "Heading + underline + green meter composition holds readable; final frame clean."),
+    "typography_captions": (28.0, "Cues 'The lesson?' / 'Charge it at twenty.' / 'You know I'm right.' single-line."),
+    "timing_pacing": (28.4, "Three staggered beats then readable hold; subtitle clears at 28.605s."),
+    "sound": (27.9, "pop accent on 'twenty'; bed continuous to the end."),
+})
+
 for sid, (t0, t1, notes) in SHOTS.items():
     for check, (t, detail) in notes.items():
         set_check(sid, check, "pass", [obs(min(max(t, t0 + 0.05), t1 - 0.05), detail, shot=sid)])
