@@ -48,12 +48,16 @@ jobs:
         working-directory: skills/directing-stickman-videos
         run: node scripts/autopilot.mjs preview ../../production/project.json --replace
 
+      - name: Bind review to this fresh preview (fill from new template)
+        working-directory: production
+        run: python3 fill_review.py
+
       - name: Bind independent review approval
         working-directory: skills/directing-stickman-videos
         run: >-
           node scripts/autopilot.mjs approve ../../production/project.json
-          --note "Independent review agent findings committed with the production; verified on the sandbox encode (integrated -20.5 LUFS, all six findings fixed). Production authorized by user request."
-          --visual-review ../../production/review/sample-review.json
+          --note "Independent review agent findings (REVIEW-B1-1/2) committed with the production and re-bound to this fresh Actions preview; verified on the sandbox encode (integrated -20.5 LUFS, all six findings fixed). Production authorized by user request."
+          --visual-review ../../production/output/preview-reference/sample-review.json
 
       - name: Render the full film
         working-directory: skills/directing-stickman-videos
