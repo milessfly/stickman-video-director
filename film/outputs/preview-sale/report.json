@@ -1,0 +1,691 @@
+{
+  "status": "automated_checks_passed_pending_visual_and_user_review",
+  "kind": "preview",
+  "technical_fixture": false,
+  "purpose": "production",
+  "delivery_ready": false,
+  "protected_inputs": [],
+  "ratio": "9:16",
+  "fingerprint": "2e36ba325c5ad659d76175ebde221742cbb6d9a96d4c12f538715978237cd760",
+  "checked_frames": 139,
+  "arm_poses_checked": 554,
+  "straight_legs_checked": 554,
+  "max_prop_contact_error_px": 2.3437142008433856e-13,
+  "external_media_reads": [],
+  "voice_speed": 1,
+  "new_story_acceptance": "not implied by reusing a tested performance",
+  "framing_review": [
+    {
+      "frame": 537,
+      "flags": [
+        [
+          "caption_near_action",
+          "prop:bottle_hook-prop"
+        ]
+      ]
+    },
+    {
+      "frame": 555,
+      "flags": [
+        [
+          "caption_near_action",
+          "farmer:arm:right:hand"
+        ]
+      ]
+    },
+    {
+      "frame": 556,
+      "flags": [
+        [
+          "caption_near_action",
+          "farmer:arm:right:hand"
+        ]
+      ]
+    },
+    {
+      "frame": 557,
+      "flags": [
+        [
+          "caption_near_action",
+          "farmer:arm:right:hand"
+        ]
+      ]
+    },
+    {
+      "frame": 558,
+      "flags": [
+        [
+          "caption_near_action",
+          "farmer:arm:right:hand"
+        ]
+      ]
+    },
+    {
+      "frame": 559,
+      "flags": [
+        [
+          "caption_near_action",
+          "farmer:arm:right:hand"
+        ]
+      ]
+    },
+    {
+      "frame": 560,
+      "flags": [
+        [
+          "caption_near_action",
+          "farmer:arm:right:hand"
+        ]
+      ]
+    },
+    {
+      "frame": 561,
+      "flags": [
+        [
+          "caption_near_action",
+          "farmer:arm:right:hand"
+        ]
+      ]
+    },
+    {
+      "frame": 562,
+      "flags": [
+        [
+          "caption_near_action",
+          "farmer:arm:right:hand"
+        ]
+      ]
+    },
+    {
+      "frame": 563,
+      "flags": [
+        [
+          "caption_near_action",
+          "farmer:arm:right:hand"
+        ]
+      ]
+    },
+    {
+      "frame": 564,
+      "flags": [
+        [
+          "caption_near_action",
+          "farmer:arm:right:hand"
+        ]
+      ]
+    },
+    {
+      "frame": 565,
+      "flags": [
+        [
+          "caption_near_action",
+          "farmer:arm:right:hand"
+        ]
+      ]
+    },
+    {
+      "frame": 566,
+      "flags": [
+        [
+          "caption_near_action",
+          "farmer:arm:right:hand"
+        ]
+      ]
+    },
+    {
+      "frame": 567,
+      "flags": [
+        [
+          "caption_near_action",
+          "farmer:arm:right:hand"
+        ]
+      ]
+    },
+    {
+      "frame": 568,
+      "flags": [
+        [
+          "caption_near_action",
+          "farmer:arm:right:hand"
+        ]
+      ]
+    },
+    {
+      "frame": 569,
+      "flags": [
+        [
+          "caption_near_action",
+          "farmer:arm:right:hand"
+        ]
+      ]
+    },
+    {
+      "frame": 570,
+      "flags": [
+        [
+          "caption_near_action",
+          "farmer:arm:right:hand"
+        ]
+      ]
+    },
+    {
+      "frame": 571,
+      "flags": [
+        [
+          "caption_near_action",
+          "farmer:arm:right:hand"
+        ]
+      ]
+    },
+    {
+      "frame": 572,
+      "flags": [
+        [
+          "caption_near_action",
+          "farmer:arm:right:hand"
+        ]
+      ]
+    },
+    {
+      "frame": 573,
+      "flags": [
+        [
+          "caption_near_action",
+          "farmer:arm:right:hand"
+        ]
+      ]
+    },
+    {
+      "frame": 574,
+      "flags": [
+        [
+          "caption_near_action",
+          "farmer:arm:right:hand"
+        ]
+      ]
+    },
+    {
+      "frame": 575,
+      "flags": [
+        [
+          "caption_near_action",
+          "farmer:arm:right:hand"
+        ]
+      ]
+    },
+    {
+      "frame": 625,
+      "flags": [
+        [
+          "caption_near_action",
+          "slick:arm:left:hand"
+        ]
+      ]
+    },
+    {
+      "frame": 626,
+      "flags": [
+        [
+          "caption_near_action",
+          "slick:arm:left:hand"
+        ]
+      ]
+    },
+    {
+      "frame": 627,
+      "flags": [
+        [
+          "caption_near_action",
+          "slick:arm:left:hand"
+        ]
+      ]
+    },
+    {
+      "frame": 628,
+      "flags": [
+        [
+          "caption_near_action",
+          "slick:arm:left:hand"
+        ]
+      ]
+    },
+    {
+      "frame": 629,
+      "flags": [
+        [
+          "caption_near_action",
+          "slick:arm:left:hand"
+        ]
+      ]
+    },
+    {
+      "frame": 630,
+      "flags": [
+        [
+          "caption_near_action",
+          "slick:arm:left:hand"
+        ]
+      ]
+    },
+    {
+      "frame": 631,
+      "flags": [
+        [
+          "caption_near_action",
+          "slick:arm:left:hand"
+        ]
+      ]
+    },
+    {
+      "frame": 632,
+      "flags": [
+        [
+          "caption_near_action",
+          "slick:arm:left:hand"
+        ]
+      ]
+    }
+  ],
+  "time_range": {
+    "start": 17.9,
+    "end": 22.533333333333335
+  },
+  "technical_status": "pass",
+  "creative_status": "pending_actual_playback_and_source_review",
+  "user_acceptance": "not_inferred",
+  "review_required": "review-pack then check-review; numeric QC never certifies motion quality",
+  "inputs": {
+    "__pycache__/b6_space.cpython-312.pyc": "a1a85a0efaff7c80df99094d0b63450246b26a9c940dc8c5f3ac94bd6439d809",
+    "__pycache__/scene.cpython-312.pyc": "36b652f2fbb02d484e7d85200b9fd66279a0f0a6c801b6942fd707e9c6732853",
+    "art/apothecary.png": "92f62d26ec6e5d638cd9ef134babdfacf343993dbfee92560ff761d1ac2b9b13",
+    "art/bottle.png": "12051e198c697c232c6de19c8bf0a1942719419c573b481341626c978c605843",
+    "art/coins.png": "e08d89b0b62a473c7a8481ac9dcae75c7d2190731737353b1cf35245da7ddea2",
+    "art/drips.png": "180f421c6d606712aaff3e51c7e53d30a61b0c7032b6a1f832b9976ba0ac9835",
+    "art/paper.png": "badd833c4a1631d982544a1aa91507f10c615053f3c23b4992a000de02b3093f",
+    "art/sparkle.png": "8a7467ce44a2ec944249ad6c2f9f37d1e07c72fb99999e4ebf2ffbe4d869259f",
+    "art/stage.png": "0a4fe9653d20ac141fe0367b8db7fbeb88a63ba3bb5619f71bf50bb76f5dad66",
+    "art/town.png": "94d4ecdd39ae49bc92901a89dc35df512484800e7c8683da15f3d97c80595383",
+    "audio/mix.wav": "12f5efb1dfb8df2f06ec60013b226919e404156858029a459321bf4be2e89e73",
+    "b6_actions.py": "4efcf86cb4f677f1369ca62bb5c87021262c8d92493428f4c91171280760db27",
+    "b6_asset_roles.py": "34355da32469e49ceb1ebdbbb1c443d025b4ae4e76aa8394789075f9ef18f1f2",
+    "b6_character_preflight.py": "561c976f7e8be8ab446e37cbbfcf2fa8d99e9c2d24219291a4f036000fe67e2d",
+    "b6_iteration.py": "c419ca71f8fe66a5a3c870ecb5df4b8c67c8da734feba4f5d41c7be4457e5910",
+    "b6_puppet.py": "a0a1232a30ed9f840dd3cff522b7aa2549c6f47218ba1ff2f64d56b69ab2b660",
+    "b6_space.py": "d006c622d63017d7d6ec1a75a56678204fc70486dae944d2b27170d8ae8d5e50",
+    "caption_renderer.py": "b487cc100cba540deeba3862bb5b41362f6bc467d1398c2bf093c00fbe3ab2e4",
+    "captions.json": "5b8f5184697ebe8c92fc79111385c2f5bbbbbcab8aafbc0f1ae8ec393ac59e97",
+    "characters.json": "ef2f706edf27efe8fc23fd8ff6dd81294dd93ac0d4071f8c3452c8388fd10906",
+    "characters/doc/front/body.png": "92777122a0517eccb2cff7ac4f2e9c1249449ed3aa7a6d4d826ec439383c6a91",
+    "characters/doc/front/cuff-left.png": "3f4129ccad3b5ca6224d170465aa2cc2f22e1415a9b918079a000965921eaadb",
+    "characters/doc/front/cuff-right.png": "aae1f77a674a69d6046c57a480143f9a6f95f056146a1fdfc5dcf7d439be3b7c",
+    "characters/doc/front/head.png": "15d1213d5567c0089c0f5e4531df0078b698c51882fec73ede9a9736e01f8202",
+    "characters/doc/front/head_flat.png": "30d9699c108a2de8d91c57d400f0e5aae070437cb3d71b8e1dc3aa48e668116d",
+    "characters/doc/front/head_gasp.png": "61bb3221babd64373034e3fcd9f66a789c9b134406a6ca7b798729f5ee93cab8",
+    "characters/doc/front/head_idea.png": "05c1418d29544aa2b3294c87644f629579c72f899a3cacb345242ad1c803d61b",
+    "characters/doc/package.json": "aa3a78c0d74930721d44ed7f67254bf20223d127ade6af0e4e623ff76f54e358",
+    "characters/doc/side/body.png": "49e53fbe3fc13692c1855362cca7c17e7b0ece515911657fd4502bbe315dc330",
+    "characters/doc/side/cuff-left.png": "6217e10fb22fe6a070d559b3efdc4a8f56810b68f667ab58b316f715a9f68793",
+    "characters/doc/side/cuff-right.png": "b11582e4573b9fbec3c3fb7abbd903a5b47f27a6167e5a44f08e1d2ffcd64858",
+    "characters/doc/side/head.png": "41a8badf2d7348e18a78e91415d4ce629713b59d791fe294a2d9b784506b4e3a",
+    "characters/doc/side/head_flat.png": "ca799c1e2291b1972e69b9a47f4ed6ca8c5a8613f685bc3d6fce3fae732c397d",
+    "characters/doc/side/head_gasp.png": "3a538822208e795e8cce8c8614f4344c920004d0cc02b086b5da03e2f6c6fca2",
+    "characters/doc/side/head_idea.png": "de3a6988707691bdf5d2dfffda9f3c6e085b17d739cf7224897eed00e9efc028",
+    "characters/doc/three_quarter/body.png": "8fc00091d04e239028b3842019c432985bd77de16a8de7a9b8e97af1c1a1b96d",
+    "characters/doc/three_quarter/cuff-left.png": "703a75d942e78012e2e58150241c4590fa7ee13dcd18875eb6154257ee8a5a66",
+    "characters/doc/three_quarter/cuff-right.png": "d97d32ed4e972965b53a14827e6656867d9bb0855db9fe8fbd0a4071ddd03ddd",
+    "characters/doc/three_quarter/head.png": "0b26eae2fead865f7a5913eb52a5a5d31e6ce65cb2af61396d4138b02f17876b",
+    "characters/doc/three_quarter/head_flat.png": "8eb7d5b9d10596a9baf8143a50a3a33901b83891f074327bacdf70a0a1146ca8",
+    "characters/doc/three_quarter/head_gasp.png": "6bd70a8be7d3f75df73e88842ccd9b8bac8c3e85bd4fa61c342b33663ac576f5",
+    "characters/doc/three_quarter/head_idea.png": "9585baa60ba8a86699ee38d06490213b971f6022de76d00f877d0b4d76193e47",
+    "characters/farmer/front/body.png": "08e56d94ac90a5b81b5d78464cdb68c6d5b4f49c1238d00ecaa8947ffbb9bfb9",
+    "characters/farmer/front/cuff-left.png": "4beb2f70fb5941cab7fa9acc3ea960faab09ad0f051960837308c11e3dc6fb92",
+    "characters/farmer/front/cuff-right.png": "fa908e3823d5660fa1a569675eb75770d0ac1141d97fab6d0730d312d3c6eb06",
+    "characters/farmer/front/head.png": "0282b85cf70c057d1f63adb94f68facb0738b3d5268c2af4a781817a0f28ed2c",
+    "characters/farmer/front/head_angry.png": "f2dc343c743a3ca8af62198aa208e4b62e0bd773129eb1e60af3f02f537149e7",
+    "characters/farmer/front/head_doubt.png": "fecbd42fe12f6c81000688a991505ff69baea8bbb6c99a14ebfcf48f9c5a7e9e",
+    "characters/farmer/package.json": "1e425c0ac4f75703118e2deaefb7992bed62cb24b53b9d9827a4c0ffbd9f1b85",
+    "characters/farmer/side/body.png": "3a137ee99ed22acf62c34ee6a67977970c72e1f2d1a980c64bc8a33fb934d6d0",
+    "characters/farmer/side/cuff-left.png": "07f02d7b4f0d021fa77722ac13c1559ab77654436a2a2d1fc336745301bdeba0",
+    "characters/farmer/side/cuff-right.png": "15ea7a7d100a8c3ee3e0646f8f182cbd878ae378e48a73796a28d64ebafb6b70",
+    "characters/farmer/side/head.png": "040206d476604783fbbfcbe13b7f73035cf183d3a86ea388489a81a6dbbb9fba",
+    "characters/farmer/side/head_angry.png": "a86312f6c47c7c0af77efd96f6b9ab16539f849be871a10c239acd4011c44d63",
+    "characters/farmer/side/head_doubt.png": "063c4b92a2bca97fb4b4c84e12259a9be009cdead537717d3a4e23d4195409f9",
+    "characters/farmer/three_quarter/body.png": "1ddc1479bf3dbca803791734602876a18df08f2a5fd85705124b42d9745f7f94",
+    "characters/farmer/three_quarter/cuff-left.png": "ca3ab23e07a28d48acbe996ae4434b145aaeb53f381307b54b33f60e1ee0b775",
+    "characters/farmer/three_quarter/cuff-right.png": "2375fa030fc76fb1d369d3fb8a78d151eb4764b3a4d2af186fc3c946b40696e4",
+    "characters/farmer/three_quarter/head.png": "21c95f9752eece1ebd48c81aa8340c7dd392234cc689eb4c9a850161bcf8996b",
+    "characters/farmer/three_quarter/head_angry.png": "544b93e6e37321e0283701793db7bcaa7c7e93faf6557876abccc0fdf1a25e19",
+    "characters/farmer/three_quarter/head_doubt.png": "1f13439ee4e7ff43d6abba6b6ccbb1204c8c6a735bb8507a151de10c94673237",
+    "characters/slick/front/body.png": "bb03697339a44be3da063f3c3c4bcec903372e084edae73ffb33aecf3d440d88",
+    "characters/slick/front/cuff-left.png": "0be1d2f4dc42397377ac9ea21941409f0720cca4ad7fa43bc6b5aa61e6d5ce4e",
+    "characters/slick/front/cuff-right.png": "fc508dd81c3ac8d1074f311cfd333512a0f91159a1f429f8765903503260aac8",
+    "characters/slick/front/head.png": "c3a0c78af97fcb2599ac6b945aed5d8735d0ffa783cf42aaa30b2b19372a00d3",
+    "characters/slick/front/head_proud.png": "c3a0c78af97fcb2599ac6b945aed5d8735d0ffa783cf42aaa30b2b19372a00d3",
+    "characters/slick/front/head_shock.png": "d104e36918a05183bd34124bea67897221244c89f6d2b92dc6f5882210119ebf",
+    "characters/slick/front/head_sly.png": "7219f2eb2e1bc4d2a90ad2fc0d39ab02c2583f21125c13c689ece704cd81fc5f",
+    "characters/slick/front/head_worry.png": "4c95a95d195da72bf2751de9ab18c80aa04eb881585443c0fc895fcba73185d5",
+    "characters/slick/package.json": "bd401441a2894e4568852b2a0f5689cc9bfd64744829261146edcc4fcc3f4a4f",
+    "characters/slick/side/body.png": "32e5dc9c63de6cb2840299ccf98826a85bcdfa1e2afb3f1ff7fc648e2fcb3552",
+    "characters/slick/side/cuff-left.png": "d45f5eb682b6f55aa44b8c5ba537fe02407699d0e47849bbac4e4b914cd2ea98",
+    "characters/slick/side/cuff-right.png": "e77350436c66ff6ddba45991e9f0e00745c5fed00b1484548c4b29076cfb37f3",
+    "characters/slick/side/head.png": "a114de0d8cbe61a04acc2d8936fbd56ef49c7d6e40f63d6a575b3715fd954d12",
+    "characters/slick/side/head_proud.png": "a114de0d8cbe61a04acc2d8936fbd56ef49c7d6e40f63d6a575b3715fd954d12",
+    "characters/slick/side/head_shock.png": "7306e382352f1b463bd213a6b61861ef8a39e1d4475e4d4c09c13bb6410a31ce",
+    "characters/slick/side/head_sly.png": "b2ee76482b00dfe4b7931ca936108f38cc4dc6720771079be46c028958cbd187",
+    "characters/slick/side/head_worry.png": "2b0909ff3b205a76ac49ac0886d6eb43d6383bf2949ad6d6220c40872b56c33f",
+    "characters/slick/three_quarter/body.png": "4cde4825ecaf1f5a8e9161bcced50ea13221d136119a9fc9e677ccdc602b19c6",
+    "characters/slick/three_quarter/cuff-left.png": "7446cd8b051789602327170b88abf274962d4683e80e2e863580ce1fb5ac1d9c",
+    "characters/slick/three_quarter/cuff-right.png": "5ab485003c6a619821cceb09e571f9222d62f793771c040633f297b1339557de",
+    "characters/slick/three_quarter/head.png": "6a4c1df07274213843299ba329cca4e89d3ab172de9fe94a53dbd99682b7a800",
+    "characters/slick/three_quarter/head_proud.png": "6a4c1df07274213843299ba329cca4e89d3ab172de9fe94a53dbd99682b7a800",
+    "characters/slick/three_quarter/head_shock.png": "5ee28f385b8b626165a34ab224a9dd2d96a6916c53b8ef88ba7b42213f94b960",
+    "characters/slick/three_quarter/head_sly.png": "3dcd17455bfceac2fd61855b884aa1a8f649607ca6b47871d57763cb3402e830",
+    "characters/slick/three_quarter/head_worry.png": "ddc9d0c64afec28a0a291d2bcbeb4ba91528bd334a73497cf60a268c39c847bc",
+    "fonts/ArchivoBlack.ttf": "dd9a89a019b4849f66ab75455fe7bdf931311042cbb0f0f97acc061539703180",
+    "formats/portrait.json": "44463b583d85669d98c6fbea0aeabc4800744eadfa0d1b46f803f5d61b143277",
+    "motion_review.py": "7a6add9ec5bf0af63cf3f1b5a95ebac81b300bc8314ba0357f6db50c3c42b224",
+    "project.json": "930cf401a5b12326cecba57080aaeba8bf09b3029cf2b3029d3c0b24be082124",
+    "quality-target.json": "e8103b7d353a14bb7584ebfd1da708f76e22b2da7dc80f30a13d89c3507e4f57",
+    "reference/eiffel-portrait-v44.mp4": "b0047f5889a7ca1fd47097d8c8b3db054ef412e2f4a7297d3fe04fc1083e5d79",
+    "run.py": "829f290f2c9c70db61832dfb207f587655ff357e80461cb7701622657316ef1d",
+    "scene.py": "f523b7e827117dc34e36f13c3035b94c85c429c6a01f58606f29abca5a466ce4",
+    "story.json": "59a1f9e2795cb70cfa8a13c3fe21c252ca1c10d653e1add65387a17dd06302ea",
+    "engine/manifest.json": "290c60c8ba670516f24cf7d2853c862cf8df6ae62d1e0777254ca4288c7a1a33"
+  },
+  "caption_cues": [
+    {
+      "text": "In 1893 this man",
+      "start": 0.28,
+      "end": 2.292
+    },
+    {
+      "text": "walked into the",
+      "start": 2.305,
+      "end": 2.843
+    },
+    {
+      "text": "Chicago World's Fair",
+      "start": 2.843,
+      "end": 4.492
+    },
+    {
+      "text": "carrying one bottle of",
+      "start": 4.78,
+      "end": 6.367
+    },
+    {
+      "text": "miracle cure Clark",
+      "start": 6.367,
+      "end": 8.043
+    },
+    {
+      "text": "Stanley the",
+      "start": 8.055,
+      "end": 9.018
+    },
+    {
+      "text": "self-declared",
+      "start": 9.018,
+      "end": 9.805
+    },
+    {
+      "text": "Rattlesnake King",
+      "start": 9.855,
+      "end": 10.918
+    },
+    {
+      "text": "promised his snake oil",
+      "start": 11.205,
+      "end": 12.593
+    },
+    {
+      "text": "could fix anything",
+      "start": 12.705,
+      "end": 14.143
+    },
+    {
+      "text": "Rheumatism lumbago",
+      "start": 14.53,
+      "end": 16.242
+    },
+    {
+      "text": "even a bad back One",
+      "start": 16.53,
+      "end": 18.092
+    },
+    {
+      "text": "bottle cost just fifty",
+      "start": 18.092,
+      "end": 19.255
+    },
+    {
+      "text": "cents And people",
+      "start": 19.255,
+      "end": 20.642
+    },
+    {
+      "text": "bought it by the",
+      "start": 20.642,
+      "end": 21.317
+    },
+    {
+      "text": "thousands For twenty",
+      "start": 21.33,
+      "end": 22.905
+    },
+    {
+      "text": "years Stanley rode",
+      "start": 22.905,
+      "end": 24.342
+    },
+    {
+      "text": "from town to town",
+      "start": 24.355,
+      "end": 25.28
+    },
+    {
+      "text": "richer with every",
+      "start": 25.792,
+      "end": 26.83
+    },
+    {
+      "text": "single stop But in 1917",
+      "start": 26.83,
+      "end": 29.317
+    },
+    {
+      "text": "federal agents seized",
+      "start": 29.542,
+      "end": 30.98
+    },
+    {
+      "text": "three hundred and",
+      "start": 31.08,
+      "end": 31.767
+    },
+    {
+      "text": "ninety of his bottles",
+      "start": 31.767,
+      "end": 32.892
+    },
+    {
+      "text": "and tested what was",
+      "start": 33.28,
+      "end": 34.155
+    },
+    {
+      "text": "really inside No snake",
+      "start": 34.155,
+      "end": 36.23
+    },
+    {
+      "text": "Not one single drop",
+      "start": 36.63,
+      "end": 37.667
+    },
+    {
+      "text": "Just mineral oil beef",
+      "start": 38.067,
+      "end": 39.593
+    },
+    {
+      "text": "fat camphor turpentine",
+      "start": 39.593,
+      "end": 41.805
+    },
+    {
+      "text": "and a dash of red",
+      "start": 42.042,
+      "end": 43.017
+    },
+    {
+      "text": "pepper for the burn His",
+      "start": 43.03,
+      "end": 44.267
+    },
+    {
+      "text": "total penalty A twenty",
+      "start": 44.267,
+      "end": 45.705
+    },
+    {
+      "text": "dollar fine That is how",
+      "start": 45.705,
+      "end": 47.505
+    },
+    {
+      "text": "one cowboy turned a",
+      "start": 47.58,
+      "end": 49.142
+    },
+    {
+      "text": "lie into a fortune and",
+      "start": 49.142,
+      "end": 50.83
+    },
+    {
+      "text": "why every fake miracle",
+      "start": 50.83,
+      "end": 52.28
+    },
+    {
+      "text": "is still called snake oil",
+      "start": 52.405,
+      "end": 54.005
+    }
+  ],
+  "render_profile": "native",
+  "dimensions": [
+    720,
+    1280
+  ],
+  "native_dimensions": [
+    720,
+    1280
+  ],
+  "fps": 30,
+  "reviewable": true,
+  "timings": {
+    "load_seconds": 1.1127,
+    "setup_seconds": 0.1267,
+    "scene_seconds": 97.7563,
+    "validation_seconds": 3.5267,
+    "caption_seconds": 1.2992,
+    "encoder_write_seconds": 0.32,
+    "mux_seconds": 0.1878,
+    "total_seconds": 107.3314
+  },
+  "caption_sidecars": [
+    "outputs/preview-sale/captions.srt",
+    "outputs/preview-sale/captions.vtt"
+  ],
+  "caption_contract": {
+    "profile": {
+      "profile": "eiffel-v44-portrait-archivo-black-v1",
+      "native_design": "9:16",
+      "font_family": "Archivo Black",
+      "font_file": "fonts/ArchivoBlack.ttf",
+      "font_sha256": "dd9a89a019b4849f66ab75455fe7bdf931311042cbb0f0f97acc061539703180",
+      "font_size": 47,
+      "stroke": 4,
+      "fill": "#ffffff",
+      "stroke_fill": "#171319",
+      "supersampling": 3,
+      "resample": "lanczos",
+      "anchor": "ms",
+      "side": 44,
+      "switch": "hard_cut",
+      "autoshrink": false,
+      "pop": false,
+      "baseline": 914,
+      "band": [
+        864,
+        951
+      ],
+      "native_layout_reason": "Native 9:16 staging keeps full silhouettes above the burned caption band; no landscape crop."
+    },
+    "renderer_sha256": "b487cc100cba540deeba3862bb5b41362f6bc467d1398c2bf093c00fbe3ab2e4",
+    "font_sha256": "dd9a89a019b4849f66ab75455fe7bdf931311042cbb0f0f97acc061539703180",
+    "cues_sha256": "5b8f5184697ebe8c92fc79111385c2f5bbbbbcab8aafbc0f1ae8ec393ac59e97",
+    "observed_cues": [
+      {
+        "text": "even a bad back One",
+        "start": 16.53,
+        "end": 18.092,
+        "raster_bounds": [
+          88,
+          873,
+          632,
+          921
+        ]
+      },
+      {
+        "text": "bottle cost just fifty",
+        "start": 18.092,
+        "end": 19.255,
+        "raster_bounds": [
+          103,
+          873,
+          620,
+          930
+        ]
+      },
+      {
+        "text": "cents And people",
+        "start": 19.255,
+        "end": 20.642,
+        "raster_bounds": [
+          132,
+          873,
+          588,
+          930
+        ]
+      },
+      {
+        "text": "bought it by the",
+        "start": 20.642,
+        "end": 21.317,
+        "raster_bounds": [
+          154,
+          873,
+          567,
+          931
+        ]
+      },
+      {
+        "text": "thousands For twenty",
+        "start": 21.33,
+        "end": 22.905,
+        "raster_bounds": [
+          76,
+          873,
+          645,
+          930
+        ]
+      }
+    ],
+    "limitation": "Configuration, font identity and measured caption raster only; decoded pixels, semantic speech timing and AV readability still require review."
+  },
+  "video": "outputs/preview-sale/preview.mp4",
+  "video_sha256": "4987b2b1556e31ab4be2aa50a82246098a56092b36645e891b53d1a58e41220a"
+}

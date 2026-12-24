@@ -1,0 +1,51 @@
+{
+  "narration": "In 1893 this man walked into the Chicago World's Fair carrying one bottle of miracle cure Clark Stanley the self-declared Rattlesnake King promised his snake oil could fix anything Rheumatism lumbago even a bad back One bottle cost just fifty cents And people bought it by the thousands For twenty years Stanley rode from town to town richer with every single stop But in 1917 federal agents seized three hundred and ninety of his bottles and tested what was really inside No snake Not one single drop Just mineral oil beef fat camphor turpentine and a dash of red pepper for the burn His total penalty A twenty dollar fine That is how one cowboy turned a lie into a fortune and why every fake miracle is still called snake oil",
+  "beats": [
+    {
+      "start": 0.0,
+      "end": 7.82,
+      "action": "Slick presents the miracle bottle on the town street."
+    },
+    {
+      "start": 7.82,
+      "end": 17.91,
+      "action": "Slick pitches the cure with a sweep and a sly wink."
+    },
+    {
+      "start": 17.91,
+      "end": 22.55,
+      "action": "Farmer buys one bottle; a real contact handoff with doubt after."
+    },
+    {
+      "start": 22.55,
+      "end": 28.04,
+      "action": "Slick rides richer: coins and sparkle accents on the stage."
+    },
+    {
+      "start": 28.04,
+      "end": 35.58,
+      "action": "Doc examines the seized bottle in the apothecary."
+    },
+    {
+      "start": 35.58,
+      "end": 38.07,
+      "action": "Doc gasps; the bottle tips and oily red drips fall."
+    },
+    {
+      "start": 38.07,
+      "end": 44.13,
+      "action": "Doc counts the fake ingredients with a raised finger."
+    },
+    {
+      "start": 44.13,
+      "end": 46.77,
+      "action": "Doc hands the twenty-dollar fine to Slick, who turns worried."
+    },
+    {
+      "start": 46.77,
+      "end": 56.0,
+      "action": "Wide pull-back: the caught salesman holds the fine, freeze ending."
+    }
+  ],
+  "status": "authored"
+}

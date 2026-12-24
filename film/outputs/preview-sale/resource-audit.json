@@ -1,0 +1,19 @@
+{
+  "project_reads": [
+    "__pycache__/b6_space.cpython-312.pyc",
+    "__pycache__/scene.cpython-312.pyc",
+    "art/apothecary.png",
+    "art/bottle.png",
+    "art/coins.png",
+    "art/drips.png",
+    "art/paper.png",
+    "art/sparkle.png",
+    "art/stage.png",
+    "art/town.png",
+    "b6_asset_roles.py",
+    "caption_renderer.py",
+    "fonts/ArchivoBlack.ttf",
+    "scene.py"
+  ],
+  "external_media_reads": []
+}

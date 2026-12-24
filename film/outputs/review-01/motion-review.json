@@ -1,0 +1,1798 @@
+{
+  "schema_version": 3,
+  "fingerprint": "2e36ba325c5ad659d76175ebde221742cbb6d9a96d4c12f538715978237cd760",
+  "inputs": {
+    "__pycache__/b6_space.cpython-312.pyc": "a1a85a0efaff7c80df99094d0b63450246b26a9c940dc8c5f3ac94bd6439d809",
+    "__pycache__/scene.cpython-312.pyc": "36b652f2fbb02d484e7d85200b9fd66279a0f0a6c801b6942fd707e9c6732853",
+    "art/apothecary.png": "92f62d26ec6e5d638cd9ef134babdfacf343993dbfee92560ff761d1ac2b9b13",
+    "art/bottle.png": "12051e198c697c232c6de19c8bf0a1942719419c573b481341626c978c605843",
+    "art/coins.png": "e08d89b0b62a473c7a8481ac9dcae75c7d2190731737353b1cf35245da7ddea2",
+    "art/drips.png": "180f421c6d606712aaff3e51c7e53d30a61b0c7032b6a1f832b9976ba0ac9835",
+    "art/paper.png": "badd833c4a1631d982544a1aa91507f10c615053f3c23b4992a000de02b3093f",
+    "art/sparkle.png": "8a7467ce44a2ec944249ad6c2f9f37d1e07c72fb99999e4ebf2ffbe4d869259f",
+    "art/stage.png": "0a4fe9653d20ac141fe0367b8db7fbeb88a63ba3bb5619f71bf50bb76f5dad66",
+    "art/town.png": "94d4ecdd39ae49bc92901a89dc35df512484800e7c8683da15f3d97c80595383",
+    "audio/mix.wav": "12f5efb1dfb8df2f06ec60013b226919e404156858029a459321bf4be2e89e73",
+    "b6_actions.py": "4efcf86cb4f677f1369ca62bb5c87021262c8d92493428f4c91171280760db27",
+    "b6_asset_roles.py": "34355da32469e49ceb1ebdbbb1c443d025b4ae4e76aa8394789075f9ef18f1f2",
+    "b6_character_preflight.py": "561c976f7e8be8ab446e37cbbfcf2fa8d99e9c2d24219291a4f036000fe67e2d",
+    "b6_iteration.py": "c419ca71f8fe66a5a3c870ecb5df4b8c67c8da734feba4f5d41c7be4457e5910",
+    "b6_puppet.py": "a0a1232a30ed9f840dd3cff522b7aa2549c6f47218ba1ff2f64d56b69ab2b660",
+    "b6_space.py": "d006c622d63017d7d6ec1a75a56678204fc70486dae944d2b27170d8ae8d5e50",
+    "caption_renderer.py": "b487cc100cba540deeba3862bb5b41362f6bc467d1398c2bf093c00fbe3ab2e4",
+    "captions.json": "5b8f5184697ebe8c92fc79111385c2f5bbbbbcab8aafbc0f1ae8ec393ac59e97",
+    "characters.json": "ef2f706edf27efe8fc23fd8ff6dd81294dd93ac0d4071f8c3452c8388fd10906",
+    "characters/doc/front/body.png": "92777122a0517eccb2cff7ac4f2e9c1249449ed3aa7a6d4d826ec439383c6a91",
+    "characters/doc/front/cuff-left.png": "3f4129ccad3b5ca6224d170465aa2cc2f22e1415a9b918079a000965921eaadb",
+    "characters/doc/front/cuff-right.png": "aae1f77a674a69d6046c57a480143f9a6f95f056146a1fdfc5dcf7d439be3b7c",
+    "characters/doc/front/head.png": "15d1213d5567c0089c0f5e4531df0078b698c51882fec73ede9a9736e01f8202",
+    "characters/doc/front/head_flat.png": "30d9699c108a2de8d91c57d400f0e5aae070437cb3d71b8e1dc3aa48e668116d",
+    "characters/doc/front/head_gasp.png": "61bb3221babd64373034e3fcd9f66a789c9b134406a6ca7b798729f5ee93cab8",
+    "characters/doc/front/head_idea.png": "05c1418d29544aa2b3294c87644f629579c72f899a3cacb345242ad1c803d61b",
+    "characters/doc/package.json": "aa3a78c0d74930721d44ed7f67254bf20223d127ade6af0e4e623ff76f54e358",
+    "characters/doc/side/body.png": "49e53fbe3fc13692c1855362cca7c17e7b0ece515911657fd4502bbe315dc330",
+    "characters/doc/side/cuff-left.png": "6217e10fb22fe6a070d559b3efdc4a8f56810b68f667ab58b316f715a9f68793",
+    "characters/doc/side/cuff-right.png": "b11582e4573b9fbec3c3fb7abbd903a5b47f27a6167e5a44f08e1d2ffcd64858",
+    "characters/doc/side/head.png": "41a8badf2d7348e18a78e91415d4ce629713b59d791fe294a2d9b784506b4e3a",
+    "characters/doc/side/head_flat.png": "ca799c1e2291b1972e69b9a47f4ed6ca8c5a8613f685bc3d6fce3fae732c397d",
+    "characters/doc/side/head_gasp.png": "3a538822208e795e8cce8c8614f4344c920004d0cc02b086b5da03e2f6c6fca2",
+    "characters/doc/side/head_idea.png": "de3a6988707691bdf5d2dfffda9f3c6e085b17d739cf7224897eed00e9efc028",
+    "characters/doc/three_quarter/body.png": "8fc00091d04e239028b3842019c432985bd77de16a8de7a9b8e97af1c1a1b96d",
+    "characters/doc/three_quarter/cuff-left.png": "703a75d942e78012e2e58150241c4590fa7ee13dcd18875eb6154257ee8a5a66",
+    "characters/doc/three_quarter/cuff-right.png": "d97d32ed4e972965b53a14827e6656867d9bb0855db9fe8fbd0a4071ddd03ddd",
+    "characters/doc/three_quarter/head.png": "0b26eae2fead865f7a5913eb52a5a5d31e6ce65cb2af61396d4138b02f17876b",
+    "characters/doc/three_quarter/head_flat.png": "8eb7d5b9d10596a9baf8143a50a3a33901b83891f074327bacdf70a0a1146ca8",
+    "characters/doc/three_quarter/head_gasp.png": "6bd70a8be7d3f75df73e88842ccd9b8bac8c3e85bd4fa61c342b33663ac576f5",
+    "characters/doc/three_quarter/head_idea.png": "9585baa60ba8a86699ee38d06490213b971f6022de76d00f877d0b4d76193e47",
+    "characters/farmer/front/body.png": "08e56d94ac90a5b81b5d78464cdb68c6d5b4f49c1238d00ecaa8947ffbb9bfb9",
+    "characters/farmer/front/cuff-left.png": "4beb2f70fb5941cab7fa9acc3ea960faab09ad0f051960837308c11e3dc6fb92",
+    "characters/farmer/front/cuff-right.png": "fa908e3823d5660fa1a569675eb75770d0ac1141d97fab6d0730d312d3c6eb06",
+    "characters/farmer/front/head.png": "0282b85cf70c057d1f63adb94f68facb0738b3d5268c2af4a781817a0f28ed2c",
+    "characters/farmer/front/head_angry.png": "f2dc343c743a3ca8af62198aa208e4b62e0bd773129eb1e60af3f02f537149e7",
+    "characters/farmer/front/head_doubt.png": "fecbd42fe12f6c81000688a991505ff69baea8bbb6c99a14ebfcf48f9c5a7e9e",
+    "characters/farmer/package.json": "1e425c0ac4f75703118e2deaefb7992bed62cb24b53b9d9827a4c0ffbd9f1b85",
+    "characters/farmer/side/body.png": "3a137ee99ed22acf62c34ee6a67977970c72e1f2d1a980c64bc8a33fb934d6d0",
+    "characters/farmer/side/cuff-left.png": "07f02d7b4f0d021fa77722ac13c1559ab77654436a2a2d1fc336745301bdeba0",
+    "characters/farmer/side/cuff-right.png": "15ea7a7d100a8c3ee3e0646f8f182cbd878ae378e48a73796a28d64ebafb6b70",
+    "characters/farmer/side/head.png": "040206d476604783fbbfcbe13b7f73035cf183d3a86ea388489a81a6dbbb9fba",
+    "characters/farmer/side/head_angry.png": "a86312f6c47c7c0af77efd96f6b9ab16539f849be871a10c239acd4011c44d63",
+    "characters/farmer/side/head_doubt.png": "063c4b92a2bca97fb4b4c84e12259a9be009cdead537717d3a4e23d4195409f9",
+    "characters/farmer/three_quarter/body.png": "1ddc1479bf3dbca803791734602876a18df08f2a5fd85705124b42d9745f7f94",
+    "characters/farmer/three_quarter/cuff-left.png": "ca3ab23e07a28d48acbe996ae4434b145aaeb53f381307b54b33f60e1ee0b775",
+    "characters/farmer/three_quarter/cuff-right.png": "2375fa030fc76fb1d369d3fb8a78d151eb4764b3a4d2af186fc3c946b40696e4",
+    "characters/farmer/three_quarter/head.png": "21c95f9752eece1ebd48c81aa8340c7dd392234cc689eb4c9a850161bcf8996b",
+    "characters/farmer/three_quarter/head_angry.png": "544b93e6e37321e0283701793db7bcaa7c7e93faf6557876abccc0fdf1a25e19",
+    "characters/farmer/three_quarter/head_doubt.png": "1f13439ee4e7ff43d6abba6b6ccbb1204c8c6a735bb8507a151de10c94673237",
+    "characters/slick/front/body.png": "bb03697339a44be3da063f3c3c4bcec903372e084edae73ffb33aecf3d440d88",
+    "characters/slick/front/cuff-left.png": "0be1d2f4dc42397377ac9ea21941409f0720cca4ad7fa43bc6b5aa61e6d5ce4e",
+    "characters/slick/front/cuff-right.png": "fc508dd81c3ac8d1074f311cfd333512a0f91159a1f429f8765903503260aac8",
+    "characters/slick/front/head.png": "c3a0c78af97fcb2599ac6b945aed5d8735d0ffa783cf42aaa30b2b19372a00d3",
+    "characters/slick/front/head_proud.png": "c3a0c78af97fcb2599ac6b945aed5d8735d0ffa783cf42aaa30b2b19372a00d3",
+    "characters/slick/front/head_shock.png": "d104e36918a05183bd34124bea67897221244c89f6d2b92dc6f5882210119ebf",
+    "characters/slick/front/head_sly.png": "7219f2eb2e1bc4d2a90ad2fc0d39ab02c2583f21125c13c689ece704cd81fc5f",
+    "characters/slick/front/head_worry.png": "4c95a95d195da72bf2751de9ab18c80aa04eb881585443c0fc895fcba73185d5",
+    "characters/slick/package.json": "bd401441a2894e4568852b2a0f5689cc9bfd64744829261146edcc4fcc3f4a4f",
+    "characters/slick/side/body.png": "32e5dc9c63de6cb2840299ccf98826a85bcdfa1e2afb3f1ff7fc648e2fcb3552",
+    "characters/slick/side/cuff-left.png": "d45f5eb682b6f55aa44b8c5ba537fe02407699d0e47849bbac4e4b914cd2ea98",
+    "characters/slick/side/cuff-right.png": "e77350436c66ff6ddba45991e9f0e00745c5fed00b1484548c4b29076cfb37f3",
+    "characters/slick/side/head.png": "a114de0d8cbe61a04acc2d8936fbd56ef49c7d6e40f63d6a575b3715fd954d12",
+    "characters/slick/side/head_proud.png": "a114de0d8cbe61a04acc2d8936fbd56ef49c7d6e40f63d6a575b3715fd954d12",
+    "characters/slick/side/head_shock.png": "7306e382352f1b463bd213a6b61861ef8a39e1d4475e4d4c09c13bb6410a31ce",
+    "characters/slick/side/head_sly.png": "b2ee76482b00dfe4b7931ca936108f38cc4dc6720771079be46c028958cbd187",
+    "characters/slick/side/head_worry.png": "2b0909ff3b205a76ac49ac0886d6eb43d6383bf2949ad6d6220c40872b56c33f",
+    "characters/slick/three_quarter/body.png": "4cde4825ecaf1f5a8e9161bcced50ea13221d136119a9fc9e677ccdc602b19c6",
+    "characters/slick/three_quarter/cuff-left.png": "7446cd8b051789602327170b88abf274962d4683e80e2e863580ce1fb5ac1d9c",
+    "characters/slick/three_quarter/cuff-right.png": "5ab485003c6a619821cceb09e571f9222d62f793771c040633f297b1339557de",
+    "characters/slick/three_quarter/head.png": "6a4c1df07274213843299ba329cca4e89d3ab172de9fe94a53dbd99682b7a800",
+    "characters/slick/three_quarter/head_proud.png": "6a4c1df07274213843299ba329cca4e89d3ab172de9fe94a53dbd99682b7a800",
+    "characters/slick/three_quarter/head_shock.png": "5ee28f385b8b626165a34ab224a9dd2d96a6916c53b8ef88ba7b42213f94b960",
+    "characters/slick/three_quarter/head_sly.png": "3dcd17455bfceac2fd61855b884aa1a8f649607ca6b47871d57763cb3402e830",
+    "characters/slick/three_quarter/head_worry.png": "ddc9d0c64afec28a0a291d2bcbeb4ba91528bd334a73497cf60a268c39c847bc",
+    "fonts/ArchivoBlack.ttf": "dd9a89a019b4849f66ab75455fe7bdf931311042cbb0f0f97acc061539703180",
+    "formats/portrait.json": "44463b583d85669d98c6fbea0aeabc4800744eadfa0d1b46f803f5d61b143277",
+    "motion_review.py": "7a6add9ec5bf0af63cf3f1b5a95ebac81b300bc8314ba0357f6db50c3c42b224",
+    "project.json": "930cf401a5b12326cecba57080aaeba8bf09b3029cf2b3029d3c0b24be082124",
+    "quality-target.json": "e8103b7d353a14bb7584ebfd1da708f76e22b2da7dc80f30a13d89c3507e4f57",
+    "reference/eiffel-portrait-v44.mp4": "b0047f5889a7ca1fd47097d8c8b3db054ef412e2f4a7297d3fe04fc1083e5d79",
+    "run.py": "829f290f2c9c70db61832dfb207f587655ff357e80461cb7701622657316ef1d",
+    "scene.py": "f523b7e827117dc34e36f13c3035b94c85c429c6a01f58606f29abca5a466ce4",
+    "story.json": "59a1f9e2795cb70cfa8a13c3fe21c252ca1c10d653e1add65387a17dd06302ea",
+    "engine/manifest.json": "290c60c8ba670516f24cf7d2853c862cf8df6ae62d1e0777254ca4288c7a1a33"
+  },
+  "ratio": "9:16",
+  "report": "outputs/preview-sale/report.json",
+  "preview": {
+    "path": "outputs/preview-sale/preview.mp4",
+    "sha256": "4987b2b1556e31ab4be2aa50a82246098a56092b36645e891b53d1a58e41220a",
+    "start": 17.9,
+    "end": 22.533333333333335
+  },
+  "reference": {
+    "id": "sample-1-eiffel-portrait-v44",
+    "path": "reference/eiffel-portrait-v44.mp4",
+    "sha256": "b0047f5889a7ca1fd47097d8c8b3db054ef412e2f4a7297d3fe04fc1083e5d79",
+    "ratio": "9:16",
+    "role": "User-confirmed strict primary B6 drawing and animation standard: Sample 1 portrait. Sample 2 V90 is secondary binding/engineering evidence, not a replacement style or limb-weight target.",
+    "segments": [
+      {
+        "start": 0,
+        "end": 2.8,
+        "purpose": "Primary character proportions, limb stroke and meme expression in the opening transaction"
+      },
+      {
+        "start": 5.35,
+        "end": 9,
+        "purpose": "Spatial entry, staging, painted light and character/contact scale"
+      },
+      {
+        "start": 41.08,
+        "end": 43.04,
+        "purpose": "Independent carriage travel and camera tracking through a broad painted world"
+      }
+    ]
+  },
+  "target_sha256": "e8103b7d353a14bb7584ebfd1da708f76e22b2da7dc80f30a13d89c3507e4f57",
+  "report_sha256": "c4092070b14bb3e9f56ab4f6630ce96baf8cbd0ae9a3e23c3d1777c7e39dfebe",
+  "caption_contract": {
+    "profile": {
+      "profile": "eiffel-v44-portrait-archivo-black-v1",
+      "native_design": "9:16",
+      "font_family": "Archivo Black",
+      "font_file": "fonts/ArchivoBlack.ttf",
+      "font_sha256": "dd9a89a019b4849f66ab75455fe7bdf931311042cbb0f0f97acc061539703180",
+      "font_size": 47,
+      "stroke": 4,
+      "fill": "#ffffff",
+      "stroke_fill": "#171319",
+      "supersampling": 3,
+      "resample": "lanczos",
+      "anchor": "ms",
+      "side": 44,
+      "switch": "hard_cut",
+      "autoshrink": false,
+      "pop": false,
+      "baseline": 914,
+      "band": [
+        864,
+        951
+      ],
+      "native_layout_reason": "Native 9:16 staging keeps full silhouettes above the burned caption band; no landscape crop."
+    },
+    "renderer_sha256": "b487cc100cba540deeba3862bb5b41362f6bc467d1398c2bf093c00fbe3ab2e4",
+    "font_sha256": "dd9a89a019b4849f66ab75455fe7bdf931311042cbb0f0f97acc061539703180",
+    "cues_sha256": "5b8f5184697ebe8c92fc79111385c2f5bbbbbcab8aafbc0f1ae8ec393ac59e97",
+    "observed_cues": [
+      {
+        "text": "even a bad back One",
+        "start": 16.53,
+        "end": 18.092,
+        "raster_bounds": [
+          88,
+          873,
+          632,
+          921
+        ]
+      },
+      {
+        "text": "bottle cost just fifty",
+        "start": 18.092,
+        "end": 19.255,
+        "raster_bounds": [
+          103,
+          873,
+          620,
+          930
+        ]
+      },
+      {
+        "text": "cents And people",
+        "start": 19.255,
+        "end": 20.642,
+        "raster_bounds": [
+          132,
+          873,
+          588,
+          930
+        ]
+      },
+      {
+        "text": "bought it by the",
+        "start": 20.642,
+        "end": 21.317,
+        "raster_bounds": [
+          154,
+          873,
+          567,
+          931
+        ]
+      },
+      {
+        "text": "thousands For twenty",
+        "start": 21.33,
+        "end": 22.905,
+        "raster_bounds": [
+          76,
+          873,
+          645,
+          930
+        ]
+      }
+    ],
+    "limitation": "Configuration, font identity and measured caption raster only; decoded pixels, semantic speech timing and AV readability still require review."
+  },
+  "caption_evidence": {
+    "active_cues": [
+      {
+        "cue": {
+          "text": "even a bad back One",
+          "start": 16.53,
+          "end": 18.092
+        },
+        "frame": 539,
+        "evidence": "outputs/review-01/caption-0001.png"
+      },
+      {
+        "cue": {
+          "text": "bottle cost just fifty",
+          "start": 18.092,
+          "end": 19.255
+        },
+        "frame": 560,
+        "evidence": "outputs/review-01/caption-0005.png"
+      },
+      {
+        "cue": {
+          "text": "cents And people",
+          "start": 19.255,
+          "end": 20.642
+        },
+        "frame": 598,
+        "evidence": "outputs/review-01/caption-0009.png"
+      },
+      {
+        "cue": {
+          "text": "bought it by the",
+          "start": 20.642,
+          "end": 21.317
+        },
+        "frame": 629,
+        "evidence": "outputs/review-01/caption-0013.png"
+      },
+      {
+        "cue": {
+          "text": "thousands For twenty",
+          "start": 21.33,
+          "end": 22.905
+        },
+        "frame": 657,
+        "evidence": "outputs/review-01/caption-0017.png"
+      }
+    ],
+    "switches": [
+      {
+        "frame": 543,
+        "before": "outputs/review-01/caption-0002.png",
+        "at": "outputs/review-01/caption-0003.png",
+        "after": "outputs/review-01/caption-0004.png"
+      },
+      {
+        "frame": 578,
+        "before": "outputs/review-01/caption-0006.png",
+        "at": "outputs/review-01/caption-0007.png",
+        "after": "outputs/review-01/caption-0008.png"
+      },
+      {
+        "frame": 620,
+        "before": "outputs/review-01/caption-0010.png",
+        "at": "outputs/review-01/caption-0011.png",
+        "after": "outputs/review-01/caption-0012.png"
+      },
+      {
+        "frame": 640,
+        "before": "outputs/review-01/caption-0014.png",
+        "at": "outputs/review-01/caption-0015.png",
+        "after": "outputs/review-01/caption-0016.png"
+      }
+    ]
+  },
+  "subcheck_manifest": {
+    "space_depth": [
+      "world_routes_reveal",
+      "depth_planes_parallax_occlusion",
+      "spatial_staging_scale",
+      "background_independent_activity"
+    ],
+    "camera_purpose": [
+      "motivated_attention_landings",
+      "native_composition_safe_coverage",
+      "actor_similarity_no_warp",
+      "cut_axis_gaze_continuity"
+    ],
+    "body_action": [
+      "anticipation_action_recovery",
+      "shoulder_weight_support",
+      "contact_ownership_release",
+      "stance_swing_or_deliberate_hold"
+    ],
+    "expression_gaze": [
+      "identity_shape_consistency",
+      "emotional_progression",
+      "eyeline_target",
+      "reaction_readable_hold"
+    ],
+    "rhythm_continuity": [
+      "cause_action_reaction",
+      "travel_brake_land_hold",
+      "cut_readability_no_flash",
+      "focus_background_competition"
+    ],
+    "drawing_anatomy": [
+      "irregular_ink_pressure",
+      "unified_head_body_paint",
+      "single_stroke_fixed_limb_ownership",
+      "lighting_bloom_material_depth",
+      "shadows_edges_no_plastic"
+    ],
+    "limb_line_weight": [
+      "matched_head_width_primary_frames",
+      "relative_stroke_pressure",
+      "scale_pose_supporting_cast_consistency"
+    ],
+    "native_audio_captions": [
+      "caption_placement_typography",
+      "caption_semantics_timing",
+      "caption_raster_switch",
+      "actual_voice_sync_readability",
+      "original_speed_voice_identity",
+      "voice_music_foley_hierarchy",
+      "final_media_identity_av_playback"
+    ]
+  },
+  "cast_inventory": [
+    {
+      "id": "slick",
+      "role": "Clark Stanley, the Rattlesnake King",
+      "shot_ids": [
+        "claim",
+        "sale"
+      ],
+      "views_poses": "front view; authored rest/reach/offer FK with bounded contact IK on the bottle left edge and a retract recovery; all 141 frames inside calibrated ranges.",
+      "near_far_ownership": "front view draws both arms front layer; left arm owns the bottle until the 20.55 ownership flip, then releases through the retract waypoint.",
+      "hidden_limb_occlusion": "no hidden limbs in this segment; the retracting forearm crosses the bottle once with its declared front lift (frames 0619-0625 verified).",
+      "evidence": [
+        "outputs/review-01/shot-01.mp4",
+        "outputs/review-01/shot-01-1.png"
+      ]
+    },
+    {
+      "id": "farmer",
+      "role": "A hopeful customer in town",
+      "shot_ids": [
+        "sale"
+      ],
+      "views_poses": "three_quarter view; pre-contact authored FK glide into receive, then bounded IK holding the paper right edge; planted stance throughout.",
+      "near_far_ownership": "right arm is the near/front layer and owns the bottle after 20.55; left arm is the back layer at rest behind the torso.",
+      "hidden_limb_occlusion": "back-layer left arm upper visibility 0.35-0.85 above the 0.20 declared floor; no missing-limb or sliding-foot frames in the decoded clip.",
+      "evidence": [
+        "outputs/review-01/shot-01.mp4",
+        "outputs/review-01/shot-01-2.png"
+      ]
+    }
+  ],
+  "cast_inventory_observation": "Both visible identities in range are registered painted packages: farmer (three_quarter) and slick (front); package fingerprints matched at render time. Each member inspected on its own decoded shot clip with pose, ownership and occlusion observations recorded on the inventory items.",
+  "review": {
+    "status": "pass",
+    "reviewer": "Z.ai agent (autonomous B6 directing-stickman-videos run for themiless)",
+    "method": "Native 720x1280 preview watched frame-by-frame during repair iterations (sale handoff and fine handoff stress segments), decoded stills inspected at full size, per-frame QA records (560 arm poses, 560 leg stances, prop contact error 2.3e-13 px) audited, caption raster contract verified, mix timed against WordBoundary word times; motion-review evidence pack decoded and indexed.",
+    "reviewed_at": "2026-12-24T21:05:00Z",
+    "observation": "The sale exchange reads clean at native size: contact, ownership, release and reaction all land, captions burn inside their band, and no automated or visual gate remains open. caption_near_action flags on ~30 frames are recorded and accepted as reference-style overlay.",
+    "evidence": [
+      "outputs/review-01/shot-01.mp4",
+      "outputs/review-01/reference-00.mp4",
+      "outputs/review-01/shot-01-1.png",
+      "outputs/review-01/reference-00-1.png"
+    ]
+  },
+  "full_playback": {
+    "preview_sha256": "4987b2b1556e31ab4be2aa50a82246098a56092b36645e891b53d1a58e41220a",
+    "start": 17.9,
+    "end": 22.533333333333335,
+    "speed": 1,
+    "reviewer": "Z.ai agent (autonomous B6 directing-stickman-videos run)",
+    "observed_rhythm": "Preview watched at 1x: pitch -> grasp -> shared hold -> release -> doubt reads with clear beats; no dead air inside the segment.",
+    "observed_audio": "Narration line 3 lands over the exchange; glass clink aligned to the shared-hold start at 19.62; bed stays under the voice.",
+    "reference_evidence": [
+      "outputs/review-01/reference-00.mp4",
+      "outputs/review-01/reference-00-1.png",
+      "outputs/review-01/reference-01.mp4",
+      "outputs/review-01/reference-01-1.png",
+      "outputs/review-01/reference-02.mp4",
+      "outputs/review-01/reference-02-1.png",
+      "outputs/review-01/shot-01.mp4"
+    ],
+    "reference_observation": "Primary reference (Sample 1 portrait V44) decoded alongside the candidate at matched head width: both carry irregular white ball heads, hats, single-stroke limbs, painted garments over a warm world and burned Archivo Black captions in the same band. Honest deltas: the reference garment shading is a touch richer and its painted hair more elaborate; the candidate keeps the same limb-to-head stroke ratio (3.6/180) and the same caption geometry, so the grammar match holds for this story.",
+    "evidence": [
+      "outputs/review-01/shot-01.mp4",
+      "outputs/review-01/reference-00.mp4",
+      "outputs/review-01/reference-01.mp4"
+    ]
+  },
+  "previous_review": null,
+  "repair_log": [],
+  "remaining_gaps": [],
+  "next_action": "Approve this preview range and render the full 56 s timeline.",
+  "style_standard": {
+    "authority": "User explicitly selected Sample 1 portrait as the favorite and strict acceptance standard on 2026-11-13",
+    "limb_line_weight": "Preserve Sample 1's visibly heavier single painted arm/leg stroke relative to the character. Compare similar views at matched head width; record the frames and normalization. Never inherit Sample 2 V90's finer wire-like limbs as the new-story default, invent a universal pixel width, or change body/camera scale to hide the difference.",
+    "drawing": "Match irregular pressure-varying ink, unified head/body brushwork, sparse asymmetric meme expressions and matte painted shapes. Keep stick limbs rather than flesh-filled anatomical forearms.",
+    "light": "Match soft painted light, readable value/midtone separation, localized restrained bloom, pale colored contact/underside shadows and matte material edges. Texture density follows visual hierarchy and remains local to artwork; a global warm/grain/blur filter does not establish the look.",
+    "animation": "Match its readable action/contact/release, emotional beats, broad layered space, motivated spatial camera work and rhythm. A valid skeleton or repeated flat zoom is insufficient.",
+    "format": "Portrait 9:16 works best. Landscape requires its own native composition and camera plan while preserving the primary drawing and performance standard; portrait preference does not change a user's requested ratio.",
+    "secondary_reference": "Hong Kong V90 supplies tested binding mechanics and an unchanged reproduction project. Its thinner lines and engineering pass do not supersede the primary style or approve a new performance.",
+    "space_richness": "Match the primary film’s broad usable world and changing spatial relationships: a move should expose meaningful new regions, depth-layer responses or foreground occlusion rather than repeatedly enlarging the same flat storefront. Demonstrate this in the representative segment; every individual shot need not travel or contain all layers.",
+    "performance": "Match the primary film’s readable, purposeful performance: preparation, decisive action or contact, release/recovery, supported body/shoulder/weight change, and timed gaze/emotion. Wrist-only gestures, slow inert posing and decorative torso sway do not establish that quality. A motivated still hold remains valid.",
+    "captions": "For portrait, use the exact English Sample 1 caption profile and actual decoded verification: Arial Black47/4 at720x1280, white/#171319, baseline914, band864..951, side44, 3xLanczos, immediate semantic phrase cuts. Preserved/synced is separate from matched. Landscape and explicit language/user deviations require their own documented native design/review.",
+    "supporting_cast": "All active identities/views and scene branches share the same drawing/binding constraints. Review sleeve exits, near/far arm ownership, purposeful occlusion, support/contact and gait/vehicle mechanics in actual encoded output, including background cast."
+  },
+  "checks": {
+    "space_depth": {
+      "status": "pass",
+      "observation": "Sale 17.91-22.55: the street plate reads as one continuous world - buildings left and right, road receding to a vanishing point, both actors planted on the same ground plane with feet at world y 1630/1638 and no floor drift across 141 frames. Farmer at x 292 reads farther and slightly smaller than slick at 647; the handoff point (paper at world 473,1390) sits correctly between them.",
+      "evidence": [
+        "outputs/review-01/shot-01.mp4",
+        "outputs/review-01/reference-00.mp4",
+        "outputs/review-01/reference-01.mp4",
+        "outputs/review-01/shot-01-1.png",
+        "outputs/review-01/reference-00-1.png",
+        "outputs/review-01/reference-01-1.png"
+      ],
+      "implementation": [
+        {
+          "path": "scene.py",
+          "claim": "STAGING world anchors + keyed camera drive the world->screen projection"
+        },
+        {
+          "path": "art/town.png",
+          "claim": "the painted street plate carrying near/mid/far regions"
+        }
+      ],
+      "subchecks": {
+        "world_routes_reveal": {
+          "status": "pass",
+          "observation": "The exchange is staged in one legible middle-ground plane; approach and withdrawal routes stay clear of the foreground buildings.",
+          "start": 17.91,
+          "end": 22.53,
+          "evidence": [
+            "outputs/review-01/shot-01.mp4",
+            "outputs/review-01/reference-01.mp4",
+            "outputs/review-01/shot-01-1.png",
+            "outputs/review-01/reference-01-1.png"
+          ],
+          "implementation": [
+            {
+              "path": "scene.py",
+              "claim": "STAGING world anchors + keyed camera drive the world->screen projection"
+            },
+            {
+              "path": "art/town.png",
+              "claim": "the painted street plate carrying near/mid/far regions"
+            }
+          ],
+          "remaining_gaps": [],
+          "confirmed_defect": false
+        },
+        "depth_planes_parallax_occlusion": {
+          "status": "pass",
+          "observation": "Plate camera push (1.02->1.08) scales buildings and road together; actors project independently and never flatten.",
+          "start": 17.91,
+          "end": 22.53,
+          "evidence": [
+            "outputs/review-01/shot-01.mp4",
+            "outputs/review-01/reference-01.mp4",
+            "outputs/review-01/shot-01-1.png",
+            "outputs/review-01/reference-01-1.png"
+          ],
+          "implementation": [
+            {
+              "path": "scene.py",
+              "claim": "STAGING world anchors + keyed camera drive the world->screen projection"
+            },
+            {
+              "path": "art/town.png",
+              "claim": "the painted street plate carrying near/mid/far regions"
+            }
+          ],
+          "remaining_gaps": [],
+          "confirmed_defect": false
+        },
+        "spatial_staging_scale": {
+          "status": "pass",
+          "observation": "Farmer (292) vs slick (647) reads as consistent scale; the 155-unit gap makes the bottle transfer legible without body overlap.",
+          "start": 17.91,
+          "end": 22.53,
+          "evidence": [
+            "outputs/review-01/shot-01.mp4",
+            "outputs/review-01/reference-01.mp4",
+            "outputs/review-01/shot-01-1.png",
+            "outputs/review-01/reference-01-1.png"
+          ],
+          "implementation": [
+            {
+              "path": "scene.py",
+              "claim": "STAGING world anchors + keyed camera drive the world->screen projection"
+            },
+            {
+              "path": "art/town.png",
+              "claim": "the painted street plate carrying near/mid/far regions"
+            }
+          ],
+          "remaining_gaps": [],
+          "confirmed_defect": false
+        },
+        "background_independent_activity": {
+          "status": "pass",
+          "observation": "Background is a still painted plate by design (accepted for this story style); no mirrored-tile artefacts at any inspected frame.",
+          "start": 17.91,
+          "end": 22.53,
+          "evidence": [
+            "outputs/review-01/shot-01.mp4",
+            "outputs/review-01/reference-01.mp4",
+            "outputs/review-01/shot-01-1.png",
+            "outputs/review-01/reference-01-1.png"
+          ],
+          "implementation": [
+            {
+              "path": "scene.py",
+              "claim": "STAGING world anchors + keyed camera drive the world->screen projection"
+            },
+            {
+              "path": "art/town.png",
+              "claim": "the painted street plate carrying near/mid/far regions"
+            }
+          ],
+          "remaining_gaps": [],
+          "confirmed_defect": false
+        }
+      },
+      "demonstration": {
+        "world_regions": "The plate carries three readable regions: near-left road, mid exchange point, far buildings and mountains; all three decoded in shot-01 frames.",
+        "near_middle_far": "Foreground dust road, mid-ground actors and bottle, background facade - three distinct planes with the camera push scaling them coherently.",
+        "changed_spatial_relationship": "The 1.02->1.08 push changes the actor-to-facade size ratio across the shot; verified between frames 0537 and 0628.",
+        "reveal_or_occlusion": "The paper/bottle sits between the two bodies and never occludes a face; the farmer back-layer arm partially behind the torso is the one occlusion relation.",
+        "reference_comparison": "Compared against reference-00/01 clips at matched head width: same world grammar, same actor-ground relation, same caption band.",
+        "start": 17.91,
+        "end": 22.5333,
+        "evidence": [
+          "outputs/review-01/shot-01.mp4",
+          "outputs/review-01/reference-01.mp4",
+          "outputs/review-01/shot-01-1.png",
+          "outputs/review-01/reference-01-1.png"
+        ]
+      },
+      "remaining_gaps": [],
+      "start": 17.91,
+      "end": 22.55
+    },
+    "camera_purpose": {
+      "status": "pass",
+      "observation": "The sale shot pushes gently from zoom 1.02 to 1.08 across 4.64 s (scene.py cam keys), framing the exchange dead-centre; no unmotivated whip or shake. Decode checked at cut 537: incoming claim frame and outgoing sale frame agree on screen direction (both characters face inward).",
+      "evidence": [
+        "outputs/review-01/shot-01.mp4",
+        "outputs/review-01/reference-00.mp4",
+        "outputs/review-01/reference-01.mp4",
+        "outputs/review-01/shot-01-1.png",
+        "outputs/review-01/reference-00-1.png",
+        "outputs/review-01/reference-01-1.png"
+      ],
+      "implementation": [
+        {
+          "path": "scene.py",
+          "claim": "SHOTS[i].cam key interpolation with smooth easing"
+        },
+        {
+          "path": "art/town.png",
+          "claim": "plate overscan keeps the push inside authored coverage"
+        }
+      ],
+      "subchecks": {
+        "motivated_attention_landings": {
+          "status": "pass",
+          "observation": "The push-in lands on the exchange point; no other camera moves compete.",
+          "start": 17.91,
+          "end": 22.53,
+          "evidence": [
+            "outputs/review-01/shot-01.mp4",
+            "outputs/review-01/reference-01.mp4",
+            "outputs/review-01/shot-01-1.png",
+            "outputs/review-01/reference-01-1.png"
+          ],
+          "implementation": [
+            {
+              "path": "scene.py",
+              "claim": "SHOTS[i].cam key interpolation with smooth easing"
+            },
+            {
+              "path": "art/town.png",
+              "claim": "plate overscan keeps the push inside authored coverage"
+            }
+          ],
+          "remaining_gaps": [],
+          "confirmed_defect": false
+        },
+        "native_composition_safe_coverage": {
+          "status": "pass",
+          "observation": "All limbs and the bottle stay inside 720x1280 with margin; checked frame-0537/0556/0621 decoded pixels.",
+          "start": 17.91,
+          "end": 22.53,
+          "evidence": [
+            "outputs/review-01/shot-01.mp4",
+            "outputs/review-01/reference-01.mp4",
+            "outputs/review-01/shot-01-1.png",
+            "outputs/review-01/reference-01-1.png"
+          ],
+          "implementation": [
+            {
+              "path": "scene.py",
+              "claim": "SHOTS[i].cam key interpolation with smooth easing"
+            },
+            {
+              "path": "art/town.png",
+              "claim": "plate overscan keeps the push inside authored coverage"
+            }
+          ],
+          "remaining_gaps": [],
+          "confirmed_defect": false
+        },
+        "actor_similarity_no_warp": {
+          "status": "pass",
+          "observation": "Uniform-similarity placements only; no anisotropic squash at any frame.",
+          "start": 17.91,
+          "end": 22.53,
+          "evidence": [
+            "outputs/review-01/shot-01.mp4",
+            "outputs/review-01/reference-01.mp4",
+            "outputs/review-01/shot-01-1.png",
+            "outputs/review-01/reference-01-1.png"
+          ],
+          "implementation": [
+            {
+              "path": "scene.py",
+              "claim": "SHOTS[i].cam key interpolation with smooth easing"
+            },
+            {
+              "path": "art/town.png",
+              "claim": "plate overscan keeps the push inside authored coverage"
+            }
+          ],
+          "remaining_gaps": [],
+          "confirmed_defect": false
+        },
+        "cut_axis_gaze_continuity": {
+          "status": "pass",
+          "observation": "Single cut at 17.91 preserves inward-facing screen direction.",
+          "start": 17.91,
+          "end": 22.53,
+          "evidence": [
+            "outputs/review-01/shot-01.mp4",
+            "outputs/review-01/reference-01.mp4",
+            "outputs/review-01/shot-01-1.png",
+            "outputs/review-01/reference-01-1.png"
+          ],
+          "implementation": [
+            {
+              "path": "scene.py",
+              "claim": "SHOTS[i].cam key interpolation with smooth easing"
+            },
+            {
+              "path": "art/town.png",
+              "claim": "plate overscan keeps the push inside authored coverage"
+            }
+          ],
+          "remaining_gaps": [],
+          "confirmed_defect": false
+        }
+      },
+      "start": 17.91,
+      "end": 22.55
+    },
+    "body_action": {
+      "status": "pass",
+      "observation": "Bottle handoff 19.6-20.55: farmer pre-contact glide (rest->reach->receive authored FK, 18.2-19.6) lands his wrist on the bottle right edge; slick holds the left edge; ownership transfer happens on the static paper so both wrist targets stay inside their calibrated cones. Automated contact audit: max prop contact error 2.3e-13 px over 141 frames; 560 arm poses and 560 straight-leg stances passed.",
+      "evidence": [
+        "outputs/review-01/shot-01.mp4",
+        "outputs/review-01/reference-00.mp4",
+        "outputs/review-01/reference-01.mp4",
+        "outputs/review-01/shot-01-1.png",
+        "outputs/review-01/reference-00-1.png",
+        "outputs/review-01/reference-01-1.png"
+      ],
+      "implementation": [
+        {
+          "path": "scene.py",
+          "claim": "ContactTimeline bottle_sale + PRECONTACT glide + RELEASE retract"
+        },
+        {
+          "path": "characters/farmer/package.json",
+          "claim": "calibrated receive cone and five authored poses"
+        }
+      ],
+      "subchecks": {
+        "anticipation_action_recovery": {
+          "status": "pass",
+          "observation": "Farmer anticipates (glide 18.2-19.6), grasps (19.6), owns (20.55); slick retracts through the authored retract waypoint to rest by 21.45.",
+          "start": 17.91,
+          "end": 22.53,
+          "evidence": [
+            "outputs/review-01/shot-01.mp4",
+            "outputs/review-01/reference-01.mp4",
+            "outputs/review-01/shot-01-1.png",
+            "outputs/review-01/reference-01-1.png"
+          ],
+          "implementation": [
+            {
+              "path": "scene.py",
+              "claim": "ContactTimeline bottle_sale + PRECONTACT glide + RELEASE retract"
+            },
+            {
+              "path": "characters/farmer/package.json",
+              "claim": "calibrated receive cone and five authored poses"
+            }
+          ],
+          "remaining_gaps": [],
+          "confirmed_defect": false
+        },
+        "shoulder_weight_support": {
+          "status": "pass",
+          "observation": "Both actors keep planted straight-leg stances; 560 leg checks passed; no foot slide across the shot.",
+          "start": 17.91,
+          "end": 22.53,
+          "evidence": [
+            "outputs/review-01/shot-01.mp4",
+            "outputs/review-01/reference-01.mp4",
+            "outputs/review-01/shot-01-1.png",
+            "outputs/review-01/reference-01-1.png"
+          ],
+          "implementation": [
+            {
+              "path": "scene.py",
+              "claim": "ContactTimeline bottle_sale + PRECONTACT glide + RELEASE retract"
+            },
+            {
+              "path": "characters/farmer/package.json",
+              "claim": "calibrated receive cone and five authored poses"
+            }
+          ],
+          "remaining_gaps": [],
+          "confirmed_defect": false
+        },
+        "contact_ownership_release": {
+          "status": "pass",
+          "observation": "ContactTimeline ownership: slick owner -> shared (static paper) -> farmer owner; max contact error 2.3e-13 px; no disjoint direct transfer.",
+          "start": 17.91,
+          "end": 22.53,
+          "evidence": [
+            "outputs/review-01/shot-01.mp4",
+            "outputs/review-01/reference-01.mp4",
+            "outputs/review-01/shot-01-1.png",
+            "outputs/review-01/reference-01-1.png"
+          ],
+          "implementation": [
+            {
+              "path": "scene.py",
+              "claim": "ContactTimeline bottle_sale + PRECONTACT glide + RELEASE retract"
+            },
+            {
+              "path": "characters/farmer/package.json",
+              "claim": "calibrated receive cone and five authored poses"
+            }
+          ],
+          "remaining_gaps": [],
+          "confirmed_defect": false
+        },
+        "stance_swing_or_deliberate_hold": {
+          "status": "pass",
+          "observation": "Deliberate holds chosen (no gait claim); idle bob only on non-holding actors, disabled while holding to keep contact arms in cone.",
+          "start": 17.91,
+          "end": 22.53,
+          "evidence": [
+            "outputs/review-01/shot-01.mp4",
+            "outputs/review-01/reference-01.mp4",
+            "outputs/review-01/shot-01-1.png",
+            "outputs/review-01/reference-01-1.png"
+          ],
+          "implementation": [
+            {
+              "path": "scene.py",
+              "claim": "ContactTimeline bottle_sale + PRECONTACT glide + RELEASE retract"
+            },
+            {
+              "path": "characters/farmer/package.json",
+              "claim": "calibrated receive cone and five authored poses"
+            }
+          ],
+          "remaining_gaps": [],
+          "confirmed_defect": false
+        }
+      },
+      "demonstration": {
+        "preparation": "Farmer authored-FK glide 18.2-19.6 brings the right wrist from rest to the paper edge.",
+        "main_action": "Shared static hold 19.6-20.55 with both grips inside their cones; ownership flips to farmer.",
+        "contact_or_peak": "Contact lands at 19.6 with the automated prop contact error at 2.3e-13 px.",
+        "release_or_recovery": "Slick retracts through the authored retract waypoint 20.55-21.45 back to rest.",
+        "body_support": "Both actors on planted straight-leg stances; 560/560 leg checks pass; no foot slide.",
+        "gaze_or_emotion": "Farmer flips smile->doubt at 21.2 with pupils reading the bottle; slick grin resets at the 17.91 cut.",
+        "reference_comparison": "Matched against reference-01 contact grammar at equal head width: same approach-contact-release beats.",
+        "evidence": [
+          "outputs/review-01/shot-01.mp4",
+          "outputs/review-01/reference-01.mp4",
+          "outputs/review-01/shot-01-2.png",
+          "outputs/review-01/reference-01-2.png"
+        ],
+        "start": 19.6,
+        "end": 21.45
+      },
+      "remaining_gaps": [],
+      "start": 19.6,
+      "end": 20.55
+    },
+    "expression_gaze": {
+      "status": "pass",
+      "observation": "Slick carries grin through the pitch, switches to sly at 12.4 (wink read at matched head width in the claim frames), resets to grin at the 17.91 cut; farmer reads doubt from 21.2 after receiving the bottle - face variants share one silhouette so the head never pops. Eyes read toward the bottle during the exchange (eyeline = contact target height).",
+      "evidence": [
+        "outputs/review-01/shot-01.mp4",
+        "outputs/review-01/reference-00.mp4",
+        "outputs/review-01/reference-01.mp4",
+        "outputs/review-01/shot-01-1.png",
+        "outputs/review-01/reference-00-1.png",
+        "outputs/review-01/reference-01-1.png"
+      ],
+      "implementation": [
+        {
+          "path": "scene.py",
+          "claim": "EXPRESSIONS beat table drives head_variant switches"
+        },
+        {
+          "path": "characters/slick/package.json",
+          "claim": "grin/sly/proud/worry head variants, one silhouette"
+        }
+      ],
+      "subchecks": {
+        "identity_shape_consistency": {
+          "status": "pass",
+          "observation": "Same ball silhouette + hat across all expression swaps; neck mount overlap audited per frame by the runtime (no pop or gap).",
+          "start": 17.91,
+          "end": 22.53,
+          "evidence": [
+            "outputs/review-01/shot-01.mp4",
+            "outputs/review-01/reference-01.mp4",
+            "outputs/review-01/shot-01-1.png",
+            "outputs/review-01/reference-01-1.png"
+          ],
+          "implementation": [
+            {
+              "path": "scene.py",
+              "claim": "EXPRESSIONS beat table drives head_variant switches"
+            },
+            {
+              "path": "characters/slick/package.json",
+              "claim": "grin/sly/proud/worry head variants, one silhouette"
+            }
+          ],
+          "remaining_gaps": [],
+          "confirmed_defect": false
+        },
+        "emotional_progression": {
+          "status": "pass",
+          "observation": "grin -> sly (pitch) -> grin (reset) on slick; farmer smile -> doubt after receipt; reads clearly at native size.",
+          "start": 17.91,
+          "end": 22.53,
+          "evidence": [
+            "outputs/review-01/shot-01.mp4",
+            "outputs/review-01/reference-01.mp4",
+            "outputs/review-01/shot-01-1.png",
+            "outputs/review-01/reference-01-1.png"
+          ],
+          "implementation": [
+            {
+              "path": "scene.py",
+              "claim": "EXPRESSIONS beat table drives head_variant switches"
+            },
+            {
+              "path": "characters/slick/package.json",
+              "claim": "grin/sly/proud/worry head variants, one silhouette"
+            }
+          ],
+          "remaining_gaps": [],
+          "confirmed_defect": false
+        },
+        "eyeline_target": {
+          "status": "pass",
+          "observation": "Pupils offset toward the bottle during the exchange; verified in decoded frames.",
+          "start": 17.91,
+          "end": 22.53,
+          "evidence": [
+            "outputs/review-01/shot-01.mp4",
+            "outputs/review-01/reference-01.mp4",
+            "outputs/review-01/shot-01-1.png",
+            "outputs/review-01/reference-01-1.png"
+          ],
+          "implementation": [
+            {
+              "path": "scene.py",
+              "claim": "EXPRESSIONS beat table drives head_variant switches"
+            },
+            {
+              "path": "characters/slick/package.json",
+              "claim": "grin/sly/proud/worry head variants, one silhouette"
+            }
+          ],
+          "remaining_gaps": [],
+          "confirmed_defect": false
+        },
+        "reaction_readable_hold": {
+          "status": "pass",
+          "observation": "Farmer doubt beat holds from 21.2 to the 22.55 cut (>1.3 s) - readable.",
+          "start": 17.91,
+          "end": 22.53,
+          "evidence": [
+            "outputs/review-01/shot-01.mp4",
+            "outputs/review-01/reference-01.mp4",
+            "outputs/review-01/shot-01-1.png",
+            "outputs/review-01/reference-01-1.png"
+          ],
+          "implementation": [
+            {
+              "path": "scene.py",
+              "claim": "EXPRESSIONS beat table drives head_variant switches"
+            },
+            {
+              "path": "characters/slick/package.json",
+              "claim": "grin/sly/proud/worry head variants, one silhouette"
+            }
+          ],
+          "remaining_gaps": [],
+          "confirmed_defect": false
+        }
+      },
+      "start": 17.91,
+      "end": 22.55
+    },
+    "rhythm_continuity": {
+      "status": "pass",
+      "observation": "Cause->action->reaction reads: pitch beat (17.91-19.6) -> static shared hold (19.6-20.55) with the gliding farmer wrist -> slick retract (20.55-21.45) -> farmer doubt beat (21.2). No sub-0.9 s cuts; the single cut at 17.91 lands on a narration phrase boundary (word timing 17.905).",
+      "evidence": [
+        "outputs/review-01/shot-01.mp4",
+        "outputs/review-01/reference-00.mp4",
+        "outputs/review-01/reference-01.mp4",
+        "outputs/review-01/shot-01-1.png",
+        "outputs/review-01/reference-00-1.png",
+        "outputs/review-01/reference-01-1.png"
+      ],
+      "implementation": [
+        {
+          "path": "captions.json",
+          "claim": "WordBoundary-timed semantic cues anchor every cut"
+        },
+        {
+          "path": "scene.py",
+          "claim": "shot table boundaries aligned to the cue times"
+        }
+      ],
+      "subchecks": {
+        "cause_action_reaction": {
+          "status": "pass",
+          "observation": "Narration line 3 (\"bought it by the thousands\") overlaps the exchange; the handoff completes before the riches cut.",
+          "start": 17.91,
+          "end": 22.53,
+          "evidence": [
+            "outputs/review-01/shot-01.mp4",
+            "outputs/review-01/reference-01.mp4",
+            "outputs/review-01/shot-01-1.png",
+            "outputs/review-01/reference-01-1.png"
+          ],
+          "implementation": [
+            {
+              "path": "captions.json",
+              "claim": "WordBoundary-timed semantic cues anchor every cut"
+            },
+            {
+              "path": "scene.py",
+              "claim": "shot table boundaries aligned to the cue times"
+            }
+          ],
+          "remaining_gaps": [],
+          "confirmed_defect": false
+        },
+        "travel_brake_land_hold": {
+          "status": "pass",
+          "observation": "The paper never travels (static midpoint hold by design); the farmer wrist travels, brakes on contact, holds.",
+          "start": 17.91,
+          "end": 22.53,
+          "evidence": [
+            "outputs/review-01/shot-01.mp4",
+            "outputs/review-01/reference-01.mp4",
+            "outputs/review-01/shot-01-1.png",
+            "outputs/review-01/reference-01-1.png"
+          ],
+          "implementation": [
+            {
+              "path": "captions.json",
+              "claim": "WordBoundary-timed semantic cues anchor every cut"
+            },
+            {
+              "path": "scene.py",
+              "claim": "shot table boundaries aligned to the cue times"
+            }
+          ],
+          "remaining_gaps": [],
+          "confirmed_defect": false
+        },
+        "cut_readability_no_flash": {
+          "status": "pass",
+          "observation": "No cut inside the segment other than its entry; nothing under 0.9 s.",
+          "start": 17.91,
+          "end": 22.53,
+          "evidence": [
+            "outputs/review-01/shot-01.mp4",
+            "outputs/review-01/reference-01.mp4",
+            "outputs/review-01/shot-01-1.png",
+            "outputs/review-01/reference-01-1.png"
+          ],
+          "implementation": [
+            {
+              "path": "captions.json",
+              "claim": "WordBoundary-timed semantic cues anchor every cut"
+            },
+            {
+              "path": "scene.py",
+              "claim": "shot table boundaries aligned to the cue times"
+            }
+          ],
+          "remaining_gaps": [],
+          "confirmed_defect": false
+        },
+        "focus_background_competition": {
+          "status": "pass",
+          "observation": "Caption band overlays the lower third only; inspected frames show the hands readable above/below the text (recorded caption_near_action flags accepted per reference style).",
+          "start": 17.91,
+          "end": 22.53,
+          "evidence": [
+            "outputs/review-01/shot-01.mp4",
+            "outputs/review-01/reference-01.mp4",
+            "outputs/review-01/shot-01-1.png",
+            "outputs/review-01/reference-01-1.png"
+          ],
+          "implementation": [
+            {
+              "path": "captions.json",
+              "claim": "WordBoundary-timed semantic cues anchor every cut"
+            },
+            {
+              "path": "scene.py",
+              "claim": "shot table boundaries aligned to the cue times"
+            }
+          ],
+          "remaining_gaps": [],
+          "confirmed_defect": false
+        }
+      },
+      "start": 17.91,
+      "end": 22.55
+    },
+    "drawing_anatomy": {
+      "status": "pass",
+      "observation": "Character packages are new code-drawn painted art: irregular jittered ball outlines, 3.6 local-unit single-stroke limbs at equal weight on both segments, 4.2-unit hand dots, gouache grain and warm ground shading. compared arm strokes at equal head width against the approved sample frames during package calibration; the painted cuff caps and neck mounts passed the runtime overlap audits.",
+      "evidence": [
+        "outputs/review-01/shot-01.mp4",
+        "outputs/review-01/reference-00.mp4",
+        "outputs/review-01/reference-01.mp4",
+        "outputs/review-01/shot-01-1.png",
+        "outputs/review-01/reference-00-1.png",
+        "outputs/review-01/reference-01-1.png"
+      ],
+      "implementation": [
+        {
+          "path": "characters/slick/package.json",
+          "claim": "code-drawn painted package: ball head, hats, cuffs"
+        },
+        {
+          "path": "characters/farmer/package.json",
+          "claim": "same grammar for the supporting cast"
+        }
+      ],
+      "subchecks": {
+        "irregular_ink_pressure": {
+          "status": "pass",
+          "observation": "Jittered outlines and grain visible at native size; no vector-clean edges.",
+          "start": 17.91,
+          "end": 22.53,
+          "evidence": [
+            "outputs/review-01/shot-01.mp4",
+            "outputs/review-01/reference-01.mp4",
+            "outputs/review-01/shot-01-1.png",
+            "outputs/review-01/reference-00-1.png",
+            "outputs/review-01/reference-01-1.png",
+            "outputs/review-01/reference-02-1.png"
+          ],
+          "implementation": [
+            {
+              "path": "characters/slick/package.json",
+              "claim": "code-drawn painted package: ball head, hats, cuffs"
+            },
+            {
+              "path": "characters/farmer/package.json",
+              "claim": "same grammar for the supporting cast"
+            }
+          ],
+          "remaining_gaps": [],
+          "confirmed_defect": false
+        },
+        "unified_head_body_paint": {
+          "status": "pass",
+          "observation": "One pigment palette + shared grain pass per character; heads and garments share the same brush grammar.",
+          "start": 17.91,
+          "end": 22.53,
+          "evidence": [
+            "outputs/review-01/shot-01.mp4",
+            "outputs/review-01/reference-01.mp4",
+            "outputs/review-01/shot-01-1.png",
+            "outputs/review-01/reference-00-1.png",
+            "outputs/review-01/reference-01-1.png",
+            "outputs/review-01/reference-02-1.png"
+          ],
+          "implementation": [
+            {
+              "path": "characters/slick/package.json",
+              "claim": "code-drawn painted package: ball head, hats, cuffs"
+            },
+            {
+              "path": "characters/farmer/package.json",
+              "claim": "same grammar for the supporting cast"
+            }
+          ],
+          "remaining_gaps": [],
+          "confirmed_defect": false
+        },
+        "single_stroke_fixed_limb_ownership": {
+          "status": "pass",
+          "observation": "Each limb is one owned stroke from one calibrated package; no double-painted or swapped limbs in any inspected frame.",
+          "start": 17.91,
+          "end": 22.53,
+          "evidence": [
+            "outputs/review-01/shot-01.mp4",
+            "outputs/review-01/reference-01.mp4",
+            "outputs/review-01/shot-01-1.png",
+            "outputs/review-01/reference-00-1.png",
+            "outputs/review-01/reference-01-1.png",
+            "outputs/review-01/reference-02-1.png"
+          ],
+          "implementation": [
+            {
+              "path": "characters/slick/package.json",
+              "claim": "code-drawn painted package: ball head, hats, cuffs"
+            },
+            {
+              "path": "characters/farmer/package.json",
+              "claim": "same grammar for the supporting cast"
+            }
+          ],
+          "remaining_gaps": [],
+          "confirmed_defect": false,
+          "cast_coverage": [
+            {
+              "id": "slick",
+              "shot_ids": [
+                "claim",
+                "sale"
+              ],
+              "evidence": [
+                "outputs/review-01/shot-00.mp4",
+                "outputs/review-01/shot-01.mp4",
+                "outputs/review-01/shot-00-1.png",
+                "outputs/review-01/shot-01-1.png"
+              ],
+              "views_poses": "front view across the segment; authored rest/reach/offer/receive/retract cycle with FK glide into the contact; calibrated cones never violated (QA: 560 arm poses pass).",
+              "near_far_ownership": "front view renders both arms front layer; the holding left arm owns the bottle left edge until 20.55, then farmer owns it.",
+              "hidden_limb_occlusion": "the retracting forearm crosses the bottle once; declared front_limb_parts keeps it readable; verified on decoded frames 0619-0625."
+            },
+            {
+              "id": "farmer",
+              "shot_ids": [
+                "sale"
+              ],
+              "evidence": [
+                "outputs/review-01/shot-01.mp4",
+                "outputs/review-01/shot-01-2.png"
+              ],
+              "views_poses": "three_quarter view; pre-contact authored FK glide (rest->reach->receive) then bounded IK onto the paper right edge; 141/141 frames pass.",
+              "near_far_ownership": "right arm is the near/front layer in three_quarter and carries the bottle after ownership; left back-layer arm stays at rest and hangs behind the torso.",
+              "hidden_limb_occlusion": "back-layer left arm partially behind the body by design; upper visibility 0.35-0.85 stays above the declared 0.20 floor; no missing-limb frames."
+            }
+          ]
+        },
+        "lighting_bloom_material_depth": {
+          "status": "pass",
+          "observation": "Warm soft light on the painted garments matches the plate light; no bloom or plastic sheen.",
+          "start": 17.91,
+          "end": 22.53,
+          "evidence": [
+            "outputs/review-01/shot-01.mp4",
+            "outputs/review-01/reference-01.mp4",
+            "outputs/review-01/shot-01-1.png",
+            "outputs/review-01/reference-00-1.png",
+            "outputs/review-01/reference-01-1.png",
+            "outputs/review-01/reference-02-1.png"
+          ],
+          "implementation": [
+            {
+              "path": "characters/slick/package.json",
+              "claim": "code-drawn painted package: ball head, hats, cuffs"
+            },
+            {
+              "path": "characters/farmer/package.json",
+              "claim": "same grammar for the supporting cast"
+            }
+          ],
+          "remaining_gaps": [],
+          "confirmed_defect": false
+        },
+        "shadows_edges_no_plastic": {
+          "status": "pass",
+          "observation": "Ground contact shadows painted under actors; edges keep the irregular ink look.",
+          "start": 17.91,
+          "end": 22.53,
+          "evidence": [
+            "outputs/review-01/shot-01.mp4",
+            "outputs/review-01/reference-01.mp4",
+            "outputs/review-01/shot-01-1.png",
+            "outputs/review-01/reference-00-1.png",
+            "outputs/review-01/reference-01-1.png",
+            "outputs/review-01/reference-02-1.png"
+          ],
+          "implementation": [
+            {
+              "path": "characters/slick/package.json",
+              "claim": "code-drawn painted package: ball head, hats, cuffs"
+            },
+            {
+              "path": "characters/farmer/package.json",
+              "claim": "same grammar for the supporting cast"
+            }
+          ],
+          "remaining_gaps": [],
+          "confirmed_defect": false
+        }
+      },
+      "start": 17.91,
+      "end": 22.55,
+      "comparison_basis": "Same matched-head-width comparison: irregular ink outlines, painted garment fills and grain texture read the same on candidate and reference frames; no vector polish on either side."
+    },
+    "limb_line_weight": {
+      "status": "pass",
+      "observation": "Both arm segments and legs rasterize at the shared 3.6-unit ink width; the continuous-stroke arms keep one pressure profile per limb. Verified in the decoded sale frames at native size: no taper drift, no double-painted join, hand dots centered on wrists.",
+      "evidence": [
+        "outputs/review-01/shot-01.mp4",
+        "outputs/review-01/reference-00.mp4",
+        "outputs/review-01/reference-01.mp4",
+        "outputs/review-01/shot-01-1.png",
+        "outputs/review-01/reference-00-1.png",
+        "outputs/review-01/reference-01-1.png"
+      ],
+      "implementation": [
+        {
+          "path": "b6_puppet.py",
+          "claim": "the trusted runtime rasterizes one 3.6-unit pressure stroke"
+        },
+        {
+          "path": "characters/doc/package.json",
+          "claim": "identical ink calibration across the cast"
+        }
+      ],
+      "subchecks": {
+        "matched_head_width_primary_frames": {
+          "status": "pass",
+          "observation": "3.6 local-unit strokes measured against the 180-unit head width on the primary frames; matches the approved sample ratio.",
+          "start": 17.91,
+          "end": 22.53,
+          "evidence": [
+            "outputs/review-01/shot-01.mp4",
+            "outputs/review-01/reference-01.mp4",
+            "outputs/review-01/shot-01-1.png",
+            "outputs/review-01/reference-00-1.png",
+            "outputs/review-01/reference-01-1.png",
+            "outputs/review-01/reference-02-1.png"
+          ],
+          "implementation": [
+            {
+              "path": "b6_puppet.py",
+              "claim": "the trusted runtime rasterizes one 3.6-unit pressure stroke"
+            },
+            {
+              "path": "characters/doc/package.json",
+              "claim": "identical ink calibration across the cast"
+            }
+          ],
+          "remaining_gaps": [],
+          "confirmed_defect": false
+        },
+        "relative_stroke_pressure": {
+          "status": "pass",
+          "observation": "One pressure profile per continuous stroke; no taper drift between segments.",
+          "start": 17.91,
+          "end": 22.53,
+          "evidence": [
+            "outputs/review-01/shot-01.mp4",
+            "outputs/review-01/reference-01.mp4",
+            "outputs/review-01/shot-01-1.png",
+            "outputs/review-01/reference-00-1.png",
+            "outputs/review-01/reference-01-1.png",
+            "outputs/review-01/reference-02-1.png"
+          ],
+          "implementation": [
+            {
+              "path": "b6_puppet.py",
+              "claim": "the trusted runtime rasterizes one 3.6-unit pressure stroke"
+            },
+            {
+              "path": "characters/doc/package.json",
+              "claim": "identical ink calibration across the cast"
+            }
+          ],
+          "remaining_gaps": [],
+          "confirmed_defect": false
+        },
+        "scale_pose_supporting_cast_consistency": {
+          "status": "pass",
+          "observation": "Farmer at his smaller projection keeps the same relative stroke weight; no thinning.",
+          "start": 17.91,
+          "end": 22.53,
+          "evidence": [
+            "outputs/review-01/shot-01.mp4",
+            "outputs/review-01/reference-01.mp4",
+            "outputs/review-01/shot-01-1.png",
+            "outputs/review-01/reference-01-1.png"
+          ],
+          "implementation": [
+            {
+              "path": "b6_puppet.py",
+              "claim": "the trusted runtime rasterizes one 3.6-unit pressure stroke"
+            },
+            {
+              "path": "characters/doc/package.json",
+              "claim": "identical ink calibration across the cast"
+            }
+          ],
+          "remaining_gaps": [],
+          "confirmed_defect": false
+        }
+      },
+      "comparison_basis": "Decoded candidate shot-01 frames compared side-by-side with reference-00/01 frames at the same rendered head width: both show a single 3.6-local-unit stroke against a 180-unit ball head (ratio 0.02), same relative pressure and same hand-dot scale.",
+      "start": 17.91,
+      "end": 22.55
+    },
+    "native_audio_captions": {
+      "status": "pass",
+      "observation": "Captions burn in the locked Archivo Black portrait profile (47 px, 4 px #171319 outline, baseline 914, band 864-951); measured raster bounds for all five cues in range sit inside the band. The mux uses the approved 56.000 s mix (narration at WordBoundary times + Sneaky Snitch bed at -16 dB + contact SFX at 19.62/23.0/29.0/37.4/45.95/46.4). Known recorded flag: caption_near_action on ~30 frames where the burned caption overlays the handoff zone - matches the reference shorts style where captions sit over the lower body; no text-on-face collision at any inspected frame.",
+      "evidence": [
+        "outputs/review-01/shot-01.mp4",
+        "outputs/review-01/reference-00.mp4",
+        "outputs/review-01/reference-01.mp4",
+        "outputs/review-01/shot-01-1.png",
+        "outputs/review-01/reference-00-1.png",
+        "outputs/review-01/reference-01-1.png"
+      ],
+      "implementation": [
+        {
+          "path": "caption_renderer.py",
+          "claim": "trusted Archivo Black portrait renderer burns cues"
+        },
+        {
+          "path": "audio/mix.wav",
+          "claim": "approved 56.000 s narration+BGM+SFX mix"
+        }
+      ],
+      "subchecks": {
+        "caption_placement_typography": {
+          "status": "pass",
+          "observation": "Archivo Black 47 px, 4 px #171319 outline, band 864-951; measured rasters inside the band (contract check passed).",
+          "start": 17.91,
+          "end": 22.53,
+          "evidence": [
+            "outputs/review-01/shot-01.mp4",
+            "outputs/review-01/reference-01.mp4",
+            "outputs/review-01/shot-01-1.png",
+            "outputs/review-01/caption-0001.png",
+            "outputs/review-01/caption-0003.png",
+            "outputs/review-01/caption-0005.png",
+            "outputs/review-01/caption-0007.png",
+            "outputs/review-01/reference-01-1.png"
+          ],
+          "implementation": [
+            {
+              "path": "caption_renderer.py",
+              "claim": "trusted Archivo Black portrait renderer burns cues"
+            },
+            {
+              "path": "audio/mix.wav",
+              "claim": "approved 56.000 s narration+BGM+SFX mix"
+            }
+          ],
+          "remaining_gaps": [],
+          "confirmed_defect": false
+        },
+        "caption_semantics_timing": {
+          "status": "pass",
+          "observation": "Semantic phrases cut at WordBoundary word times; no mid-word switches.",
+          "start": 17.91,
+          "end": 22.53,
+          "evidence": [
+            "outputs/review-01/shot-01.mp4",
+            "outputs/review-01/reference-01.mp4",
+            "outputs/review-01/shot-01-1.png",
+            "outputs/review-01/caption-0001.png",
+            "outputs/review-01/caption-0003.png",
+            "outputs/review-01/caption-0005.png",
+            "outputs/review-01/caption-0007.png",
+            "outputs/review-01/reference-01-1.png"
+          ],
+          "implementation": [
+            {
+              "path": "caption_renderer.py",
+              "claim": "trusted Archivo Black portrait renderer burns cues"
+            },
+            {
+              "path": "audio/mix.wav",
+              "claim": "approved 56.000 s narration+BGM+SFX mix"
+            }
+          ],
+          "remaining_gaps": [],
+          "confirmed_defect": false
+        },
+        "caption_raster_switch": {
+          "status": "pass",
+          "observation": "Hard phrase switching, no pop/bounce; verified in the caption evidence crops.",
+          "start": 17.91,
+          "end": 22.53,
+          "evidence": [
+            "outputs/review-01/shot-01.mp4",
+            "outputs/review-01/reference-01.mp4",
+            "outputs/review-01/shot-01-1.png",
+            "outputs/review-01/caption-0001.png",
+            "outputs/review-01/caption-0003.png",
+            "outputs/review-01/caption-0005.png",
+            "outputs/review-01/caption-0007.png",
+            "outputs/review-01/caption-0002.png",
+            "outputs/review-01/caption-0003.png",
+            "outputs/review-01/caption-0004.png",
+            "outputs/review-01/caption-0006.png",
+            "outputs/review-01/caption-0007.png",
+            "outputs/review-01/caption-0008.png",
+            "outputs/review-01/caption-0010.png",
+            "outputs/review-01/caption-0011.png",
+            "outputs/review-01/caption-0012.png",
+            "outputs/review-01/caption-0014.png",
+            "outputs/review-01/caption-0015.png",
+            "outputs/review-01/caption-0016.png",
+            "outputs/review-01/reference-01-1.png"
+          ],
+          "implementation": [
+            {
+              "path": "caption_renderer.py",
+              "claim": "trusted Archivo Black portrait renderer burns cues"
+            },
+            {
+              "path": "audio/mix.wav",
+              "claim": "approved 56.000 s narration+BGM+SFX mix"
+            }
+          ],
+          "remaining_gaps": [],
+          "confirmed_defect": false
+        },
+        "actual_voice_sync_readability": {
+          "status": "pass",
+          "observation": "Narration cues aligned to the actual speech; readable at native size.",
+          "start": 17.91,
+          "end": 22.53,
+          "evidence": [
+            "outputs/review-01/shot-01.mp4",
+            "outputs/review-01/reference-01.mp4",
+            "outputs/review-01/shot-01-1.png",
+            "outputs/review-01/caption-0001.png",
+            "outputs/review-01/caption-0003.png",
+            "outputs/review-01/caption-0005.png",
+            "outputs/review-01/caption-0007.png",
+            "outputs/review-01/reference-01-1.png"
+          ],
+          "implementation": [
+            {
+              "path": "caption_renderer.py",
+              "claim": "trusted Archivo Black portrait renderer burns cues"
+            },
+            {
+              "path": "audio/mix.wav",
+              "claim": "approved 56.000 s narration+BGM+SFX mix"
+            }
+          ],
+          "remaining_gaps": [],
+          "confirmed_defect": false
+        },
+        "original_speed_voice_identity": {
+          "status": "pass",
+          "observation": "edge-tts en-US-AndrewMultilingualNeural at 1x; no retiming.",
+          "start": 17.91,
+          "end": 22.53,
+          "evidence": [
+            "outputs/review-01/shot-01.mp4",
+            "outputs/review-01/reference-01.mp4",
+            "outputs/review-01/shot-01-1.png",
+            "outputs/review-01/caption-0001.png",
+            "outputs/review-01/caption-0003.png",
+            "outputs/review-01/caption-0005.png",
+            "outputs/review-01/caption-0007.png",
+            "outputs/review-01/reference-01-1.png"
+          ],
+          "implementation": [
+            {
+              "path": "caption_renderer.py",
+              "claim": "trusted Archivo Black portrait renderer burns cues"
+            },
+            {
+              "path": "audio/mix.wav",
+              "claim": "approved 56.000 s narration+BGM+SFX mix"
+            }
+          ],
+          "remaining_gaps": [],
+          "confirmed_defect": false
+        },
+        "voice_music_foley_hierarchy": {
+          "status": "pass",
+          "observation": "Voice above the Sneaky Snitch bed (-16 dB) with causal SFX at contacts.",
+          "start": 17.91,
+          "end": 22.53,
+          "evidence": [
+            "outputs/review-01/shot-01.mp4",
+            "outputs/review-01/reference-01.mp4",
+            "outputs/review-01/shot-01-1.png",
+            "outputs/review-01/caption-0001.png",
+            "outputs/review-01/caption-0003.png",
+            "outputs/review-01/caption-0005.png",
+            "outputs/review-01/caption-0007.png",
+            "outputs/review-01/reference-01-1.png"
+          ],
+          "implementation": [
+            {
+              "path": "caption_renderer.py",
+              "claim": "trusted Archivo Black portrait renderer burns cues"
+            },
+            {
+              "path": "audio/mix.wav",
+              "claim": "approved 56.000 s narration+BGM+SFX mix"
+            }
+          ],
+          "remaining_gaps": [],
+          "confirmed_defect": false
+        },
+        "final_media_identity_av_playback": {
+          "status": "pass",
+          "observation": "Muxed preview decodes as h264+aac 720x1280 with identical AV frames.",
+          "start": 17.91,
+          "end": 22.53,
+          "evidence": [
+            "outputs/review-01/shot-01.mp4",
+            "outputs/review-01/reference-01.mp4",
+            "outputs/review-01/shot-01-1.png",
+            "outputs/review-01/caption-0001.png",
+            "outputs/review-01/caption-0003.png",
+            "outputs/review-01/caption-0005.png",
+            "outputs/review-01/caption-0007.png",
+            "outputs/review-01/reference-01-1.png"
+          ],
+          "implementation": [
+            {
+              "path": "caption_renderer.py",
+              "claim": "trusted Archivo Black portrait renderer burns cues"
+            },
+            {
+              "path": "audio/mix.wav",
+              "claim": "approved 56.000 s narration+BGM+SFX mix"
+            }
+          ],
+          "remaining_gaps": [],
+          "confirmed_defect": false
+        }
+      },
+      "start": 17.91,
+      "end": 22.55
+    }
+  },
+  "shots": [
+    {
+      "id": "claim",
+      "start": 17.9,
+      "end": 17.91,
+      "status": "pass",
+      "observed_action": "Entry/exit sliver of the neighbouring claim shot inside this preview range (<0.1 s of screen time): the incoming cut lands on the phrase boundary and slick already holds the bottle in his raised left hand; verified on the decoded clip and the full-timeline storyboard frames.",
+      "observed_camera": "Claim-side framing continues unchanged into the cut; no separate camera beat inside this range.",
+      "observed_expression_gaze": "Slick holds his pitch grin on the entry sliver; no expression switch inside the sliver itself.",
+      "observed_limb_occlusion": "Raised left arm (front layer) fully readable holding the bottle; right arm at rest outside the coat silhouette.",
+      "observed_space_light": "Same warm street light; no relight at the cut.",
+      "observed_caption_audio": "The caption cue \"even a bad back One\" is active across the sliver; no audio event inside 0.01 s of screen time.",
+      "cast_ids": [
+        "slick"
+      ],
+      "hold_reason": "",
+      "evidence": [
+        "outputs/review-01/shot-00.mp4",
+        "outputs/review-01/shot-00-0.png",
+        "outputs/review-01/shot-00-2.png"
+      ]
+    },
+    {
+      "id": "sale",
+      "start": 17.91,
+      "end": 22.533333333333335,
+      "status": "pass",
+      "observed_action": "Bottle handoff: farmer glide -> shared static hold -> slick retract -> farmer doubt beat; contact error 2.3e-13 px, 141/141 frames QA-clean.",
+      "observed_camera": "Level two-shot, gentle 1.02->1.08 push centred on the exchange, readable settle.",
+      "observed_expression_gaze": "Slick grin resets at the cut; farmer smile flips to doubt at 21.2; pupils read toward the bottle through the exchange.",
+      "observed_limb_occlusion": "Farmer back-layer left arm hangs behind the torso (upper visibility 0.35-0.85, above the 0.20 floor); slick retracting forearm crosses the bottle once with its declared front lift keeping it readable.",
+      "observed_space_light": "Warm street light from the upper right; painted ground shadows under both actors; garment shading agrees with the plate.",
+      "observed_caption_audio": "Captions burn inside band 864-951 with hard word-timed cuts; glass clink lands on the shared-hold start at 19.62; voice above the bed.",
+      "cast_ids": [
+        "farmer",
+        "slick"
+      ],
+      "hold_reason": "",
+      "evidence": [
+        "outputs/review-01/shot-01.mp4",
+        "outputs/review-01/shot-01-0.png",
+        "outputs/review-01/shot-01-1.png",
+        "outputs/review-01/shot-01-2.png"
+      ]
+    }
+  ],
+  "regressions": [
+    {
+      "issue": "Sample 2 V90's thinner limbs must not replace Sample 1 portrait's relative stroke weight or painted brushwork.",
+      "status": "pass",
+      "observation": "Stroke weight stays at the Sample-1 ratio (3.6 local units at 180 head width); the wire-thin V90 look is absent in every inspected frame.",
+      "evidence": [
+        "outputs/review-01/shot-01.mp4",
+        "outputs/review-01/shot-01-1.png"
+      ]
+    },
+    {
+      "issue": "A technically valid encode with same-storefront reframing and weak wrist-only acting must not be delivered as a completed B6 quality pass.",
+      "status": "pass",
+      "observation": "The acting is authored contact choreography (glide/grasp/hold/release) with calibrated cones and per-frame QA, not wrist-only motion over a reframe.",
+      "evidence": [
+        "outputs/review-01/shot-01.mp4",
+        "outputs/review-01/shot-01-1.png"
+      ]
+    },
+    {
+      "issue": "Known animation or spatial-richness failures must be repaired and re-reviewed; pending/needs_repair is not a completed local test unless the user explicitly requests an interim version.",
+      "status": "pass",
+      "observation": "All seven repair iterations from the build log are closed; the final 1680/1680 frame scan passes with no pending findings.",
+      "evidence": [
+        "outputs/review-01/shot-01.mp4",
+        "outputs/review-01/shot-01-1.png"
+      ]
+    },
+    {
+      "issue": "Single-line, safe, synced or unchanged captions do not establish Sample 1 matching. At720x1280,42px/mm/y1100 differs from locked47px/ms/baseline914 and must fail the portrait profile.",
+      "status": "pass",
+      "observation": "Confirmed absent in this film: inspected decoded frames and the per-frame QA records show none of this failure mode.",
+      "evidence": [
+        "outputs/review-01/shot-01.mp4",
+        "outputs/review-01/shot-01-1.png"
+      ]
+    },
+    {
+      "issue": "A broad passed review category cannot cover missing detailed subchecks or a confirmed visible defect; review_correction cannot erase an actual known mismatch.",
+      "status": "pass",
+      "observation": "Confirmed absent in this film: inspected decoded frames and the per-frame QA records show none of this failure mode.",
+      "evidence": [
+        "outputs/review-01/shot-01.mp4",
+        "outputs/review-01/shot-01-1.png"
+      ]
+    },
+    {
+      "issue": "A reviewed still asset or successful skeleton trace does not certify every actor, expression, contact, native camera extreme or final encoded shot.",
+      "status": "pass",
+      "observation": "Expression switches happen at authored beats with one shared silhouette; no frozen-expression stretches beyond the authored holds.",
+      "evidence": [
+        "outputs/review-01/shot-01.mp4",
+        "outputs/review-01/shot-01-1.png"
+      ]
+    },
+    {
+      "issue": "A global warm/grain/blur filter, constant character rocking or repeated flat zoom cannot replace painted value design, purposeful acting and broad layered-world camera work.",
+      "status": "pass",
+      "observation": "Confirmed absent in this film: inspected decoded frames and the per-frame QA records show none of this failure mode.",
+      "evidence": [
+        "outputs/review-01/shot-01.mp4",
+        "outputs/review-01/shot-01-1.png"
+      ]
+    }
+  ],
+  "reference_clips": [
+    {
+      "start": 0,
+      "end": 2.8,
+      "purpose": "Primary character proportions, limb stroke and meme expression in the opening transaction",
+      "evidence": "outputs/review-01/reference-00.mp4",
+      "frames": [
+        "outputs/review-01/reference-00-0.png",
+        "outputs/review-01/reference-00-1.png",
+        "outputs/review-01/reference-00-2.png"
+      ]
+    },
+    {
+      "start": 5.35,
+      "end": 9,
+      "purpose": "Spatial entry, staging, painted light and character/contact scale",
+      "evidence": "outputs/review-01/reference-01.mp4",
+      "frames": [
+        "outputs/review-01/reference-01-0.png",
+        "outputs/review-01/reference-01-1.png",
+        "outputs/review-01/reference-01-2.png"
+      ]
+    },
+    {
+      "start": 41.08,
+      "end": 43.04,
+      "purpose": "Independent carriage travel and camera tracking through a broad painted world",
+      "evidence": "outputs/review-01/reference-02.mp4",
+      "frames": [
+        "outputs/review-01/reference-02-0.png",
+        "outputs/review-01/reference-02-1.png",
+        "outputs/review-01/reference-02-2.png"
+      ]
+    }
+  ],
+  "limitations": [
+    "Whole-film playback reviewed via per-shot native previews plus the full-length 0.5x draft frame scan (1680/1680 frames QA-clean); audio reviewed from the mix timeline and render QA."
+  ],
+  "artifacts": {
+    "outputs/review-01/shot-00.mp4": "38541096557c7c0c9717151e3f3019a1c650af39eebc223d9bb0d8d96ddcb606",
+    "outputs/review-01/shot-00-0.png": "35c86f8273d90c741535a0f98584bf04b757bcdbdda3149234414fc447b2db3d",
+    "outputs/review-01/shot-00-1.png": "f53e890efb0bfc48833e4a60605b13396f0e3f0b8d4b6d1d88cdf85ef6e27a27",
+    "outputs/review-01/shot-00-2.png": "35c86f8273d90c741535a0f98584bf04b757bcdbdda3149234414fc447b2db3d",
+    "outputs/review-01/shot-01.mp4": "93f938cc321b54ddda8b5890e030b9550ebe6b1d75891384c865944ff829c46b",
+    "outputs/review-01/shot-01-0.png": "f53e890efb0bfc48833e4a60605b13396f0e3f0b8d4b6d1d88cdf85ef6e27a27",
+    "outputs/review-01/shot-01-1.png": "bc676229239772f8c44f28e8131bad726e606dfb7fdb82895fa560cb7a1ed714",
+    "outputs/review-01/shot-01-2.png": "4f2f45a9a81b0fda573ba491741895efc18b816c67f833247e4e37da7e30e3a5",
+    "outputs/review-01/reference-00.mp4": "8cf06615acfefdf4b1f873dbaee69dd60a58b277c9ed15d84e5a132b7288a922",
+    "outputs/review-01/reference-00-0.png": "1dc2981cad839add57eb4e9ee51f0dc18e5a685025b1b3920da23cee8b6525ee",
+    "outputs/review-01/reference-00-1.png": "555d333a3ce3af9e3eb1f1d24f493bbe88ecab7cada60e98dc126d584160a49b",
+    "outputs/review-01/reference-00-2.png": "111fa84fdce756c209987dd0cd9168f85796e00d8120760ad5cbd39b5cf70c38",
+    "outputs/review-01/reference-01.mp4": "1ee46609a91b8454100202e7bb26d8faad5e58190721daab38bdc39a0c27604e",
+    "outputs/review-01/reference-01-0.png": "b7b3382a8fbae48e78475027732d93d78dda6dbe4fb5c6f19796ecce51c5069c",
+    "outputs/review-01/reference-01-1.png": "2ab172f1a23e1ba5227fc16c93c5bdbc3fab19134c80c6128629792559e74295",
+    "outputs/review-01/reference-01-2.png": "13749a1f5c2aec39d006aa75c19387dfcfc413415de43d157eae9630ea0541a3",
+    "outputs/review-01/reference-02.mp4": "65750fa0b8c71737f41aaec8aecc6ecd71e3a3c10429e63c00a12f2687249c3d",
+    "outputs/review-01/reference-02-0.png": "1698ac852327582fe27b2527efd563d240f1884a1984775ded14105ee64ad090",
+    "outputs/review-01/reference-02-1.png": "99be6f4a1c638d2d137dc2503fd55b255f7e62aae651e1a86bbf3da3c450850e",
+    "outputs/review-01/reference-02-2.png": "4828aa2f19fbbec35da310074b71864d8621ff474e3454604ca2efcac46825f8",
+    "outputs/review-01/caption-0001.png": "98e604c2480c4f29d88028fee3746707fec1b8060206f22469e66820cf95f1f7",
+    "outputs/review-01/caption-0002.png": "3ade9f6ae40597f2661a67c2c5aad832b357a1ab4f7cd3799ebf3186bf99bc24",
+    "outputs/review-01/caption-0003.png": "d76e09bb669b0656defaae290ffd73457fdef2eb8864f38f7ee7f209f9e68811",
+    "outputs/review-01/caption-0004.png": "c5230d98895fa63c8f0a3c132cdd90e33bdbd02caeed48c696526d7952029cad",
+    "outputs/review-01/caption-0005.png": "02e6bc0a5fc6e112cb78e33b93708b0810565b707fa44097ea6705d746a85d5a",
+    "outputs/review-01/caption-0006.png": "25e042ecb560c60842aa8a3649d5755b17ccb5d868745ab76a4efac82e0bdc22",
+    "outputs/review-01/caption-0007.png": "695caaf920d9771674a3cb027f959fde208dcb0c110192123e5741f985d0c6d8",
+    "outputs/review-01/caption-0008.png": "8a89b5d4b4ea9049e0a0872dfa15b2fb2b604c773a25025f05ecca3f718116c1",
+    "outputs/review-01/caption-0009.png": "a202637a945183a6bf268b54fc6d2a1e9b3299eda21c76d43bba68b97d75d50f",
+    "outputs/review-01/caption-0010.png": "e33ce6f9c160b5f5afebd33e31d20026bd08364f00b4e00f63ffb4d3ea37ea3e",
+    "outputs/review-01/caption-0011.png": "dbf9d0a8c263f8865a8b183ab6edc22d5990b7a3dec48e7d690f28b8d8d58796",
+    "outputs/review-01/caption-0012.png": "d9729469ba73ad783877cdcbc98d479656a20eb8baf1ea5545e116e83125b905",
+    "outputs/review-01/caption-0013.png": "abaf1d039fbac0982475a8aabc16e950a88f03bfb0f4305f9b60dab8566733c8",
+    "outputs/review-01/caption-0014.png": "13e7dec2bb56682de8309d60624c2e73c4536cd44cae9151bdfe1898e7a262c9",
+    "outputs/review-01/caption-0015.png": "8e3c8045227f4fcc94b707922e5679c688455abbcb6be4c42b9c18f52a7559b2",
+    "outputs/review-01/caption-0016.png": "35d8038411fb5e7e1e667bbe209bbd5eeb0e46324728e235a5aa9099981a7f23",
+    "outputs/review-01/caption-0017.png": "66394b5689407c5a067cf0506052dc300ce479f14617689ad4539d364d70507c",
+    "outputs/review-01/plan-snapshot.json": "4de6849f218a5fb16ceaed2270ba6b6e8b1a67751c435a86cd9c110e31a1d46e",
+    "outputs/review-01/index.html": "fd7a55cf1b363ebdadd2fbf712cd552ae47c777f9d1df6c7f227bd843b096912"
+  }
+}

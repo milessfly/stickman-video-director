@@ -1,0 +1,46 @@
+{
+  "version": 2,
+  "style": "B6",
+  "renderer": "b6-production-v1",
+  "purpose": "production",
+  "stage": "authored",
+  "duration": 56.0,
+  "fps": 30,
+  "scene": "scene.py",
+  "story": "story.json",
+  "captions": "captions.json",
+  "formats": {
+    "9:16": "formats/portrait.json"
+  },
+  "voice": {
+    "name": "edge-tts en-US-AndrewMultilingualNeural (free local synthesis)",
+    "path": "audio/mix.wav",
+    "sha256": "12f5efb1dfb8df2f06ec60013b226919e404156858029a459321bf4be2e89e73",
+    "source": "Local edge-tts narration mixed with bundled licensed BGM/SFX; original speed, no retiming"
+  },
+  "bindings": null,
+  "character_system": {
+    "schema": "b6-character-system/1",
+    "registry": "characters.json"
+  },
+  "quality_target": "quality-target.json",
+  "caption_font_variant": "archivo-black",
+  "inputs": [
+    "art/town.png",
+    "art/stage.png",
+    "art/apothecary.png",
+    "art/bottle.png",
+    "art/paper.png",
+    "art/sparkle.png",
+    "art/drips.png",
+    "art/coins.png",
+    "__pycache__/b6_space.cpython-312.pyc",
+    "__pycache__/scene.cpython-312.pyc"
+  ],
+  "review": {
+    "status": "pending",
+    "art": null,
+    "acting": null,
+    "sound": null
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "schema": "b6-character-registry/1",
+  "actors": [
+    {
+      "id": "slick",
+      "package": "characters/slick",
+      "views": [
+        "front",
+        "three_quarter",
+        "side"
+      ]
+    },
+    {
+      "id": "doc",
+      "package": "characters/doc",
+      "views": [
+        "front",
+        "three_quarter",
+        "side"
+      ]
+    },
+    {
+      "id": "farmer",
+      "package": "characters/farmer",
+      "views": [
+        "front",
+        "three_quarter",
+        "side"
+      ]
+    }
+  ],
+  "rigid_cast": []
+}

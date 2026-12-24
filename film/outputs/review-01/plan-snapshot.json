@@ -1,0 +1,211 @@
+{
+  "ratio": "9:16",
+  "native_design": "9:16",
+  "width": 720,
+  "height": 1280,
+  "shots": [
+    {
+      "id": "hook",
+      "start": 0.0,
+      "end": 7.82,
+      "composition": "Western street wide; salesman right of centre, bottle raised; dusty road depth.",
+      "action": "Slick presents the bottle with a raised hold and idle sway.",
+      "camera": "Slow push-in across the street with a readable settle.",
+      "transition": "Continuous into the closer claim framing.",
+      "staging": {
+        "slick": [
+          500,
+          1300
+        ]
+      }
+    },
+    {
+      "id": "claim",
+      "start": 7.82,
+      "end": 17.91,
+      "composition": "Medium close on Slick; hats and signage crop out; caption band clear.",
+      "action": "Sales pitch: free-arm sweep, then a sly wink beat.",
+      "camera": "Closer reframe with a slight lateral drift and settle.",
+      "transition": "Cut wide for the sale.",
+      "staging": {
+        "slick": [
+          500,
+          1300
+        ]
+      }
+    },
+    {
+      "id": "sale",
+      "start": 17.91,
+      "end": 22.55,
+      "composition": "Two-shot: farmer left facing right, slick right; handoff space centred.",
+      "action": "Real contact handoff of the bottle; farmer doubts after receiving.",
+      "camera": "Level two-shot with a gentle push toward the exchange.",
+      "transition": "Cut to the wagon stage.",
+      "staging": {
+        "slick": [
+          445,
+          1270
+        ],
+        "farmer": [
+          128,
+          1278
+        ]
+      }
+    },
+    {
+      "id": "riches",
+      "start": 22.55,
+      "end": 28.04,
+      "composition": "Stage framing with crate backdrop; coins and sparkles over the bottle.",
+      "action": "Slick proud with raised bottle; sparkle twinkle accents.",
+      "camera": "Slow rise push-in.",
+      "transition": "Hard cut to the apothecary.",
+      "staging": {
+        "slick": [
+          430,
+          1280
+        ]
+      }
+    },
+    {
+      "id": "seizure",
+      "start": 28.04,
+      "end": 35.58,
+      "composition": "Apothecary shelves; doc three-quarter facing the bottle at eye height.",
+      "action": "Doc examines the seized bottle; flat frown beat near the end.",
+      "camera": "Slow push past the shelves.",
+      "transition": "Cut closer for the reveal.",
+      "staging": {
+        "doc": [
+          350,
+          1278
+        ]
+      }
+    },
+    {
+      "id": "reveal",
+      "start": 35.58,
+      "end": 38.07,
+      "composition": "Close on doc front; bottle tipped, red drips under the mouth.",
+      "action": "Gasp beat; bottle tilts and drips fall.",
+      "camera": "Tightest framing; slight zoom for shock.",
+      "transition": "Pull back to medium.",
+      "staging": {
+        "doc": [
+          350,
+          1278
+        ]
+      }
+    },
+    {
+      "id": "recipe",
+      "start": 38.07,
+      "end": 44.13,
+      "composition": "Medium doc front with bottle and fading drips.",
+      "action": "Doc counts ingredients with a raised finger, idea face.",
+      "camera": "Drifting settle to the left.",
+      "transition": "Cut back to the street for the fine.",
+      "staging": {
+        "doc": [
+          350,
+          1278
+        ]
+      }
+    },
+    {
+      "id": "fine",
+      "start": 44.13,
+      "end": 46.77,
+      "composition": "Street two-shot: doc mirrored three-quarter right, slick left.",
+      "action": "Contact handoff of the paper fine; slick turns worried after receipt.",
+      "camera": "Level two-shot push.",
+      "transition": "Pull back wide for the ending.",
+      "staging": {
+        "slick": [
+          145,
+          1270
+        ],
+        "doc": [
+          500,
+          1272
+        ]
+      }
+    },
+    {
+      "id": "outro",
+      "start": 46.77,
+      "end": 56.0,
+      "composition": "Wide street; both silhouettes clear of the caption band; readable ending.",
+      "action": "Slick holds the fine with a caught look; freeze settle.",
+      "camera": "Pull back and hold for the punchline.",
+      "transition": "End of film.",
+      "staging": {
+        "slick": [
+          300,
+          1275
+        ],
+        "doc": [
+          560,
+          1272
+        ]
+      }
+    }
+  ],
+  "cast_inventory": [
+    {
+      "id": "slick",
+      "role": "Clark Stanley, the Rattlesnake King",
+      "shot_ids": [
+        "hook",
+        "claim",
+        "sale",
+        "riches",
+        "fine",
+        "outro"
+      ]
+    },
+    {
+      "id": "farmer",
+      "role": "A hopeful customer in town",
+      "shot_ids": [
+        "sale"
+      ]
+    },
+    {
+      "id": "doc",
+      "role": "Federal chemist examining the bottle",
+      "shot_ids": [
+        "seizure",
+        "reveal",
+        "recipe",
+        "fine",
+        "outro"
+      ]
+    }
+  ],
+  "caption": {
+    "profile": "eiffel-v44-portrait-archivo-black-v1",
+    "native_design": "9:16",
+    "font_family": "Archivo Black",
+    "font_file": "fonts/ArchivoBlack.ttf",
+    "font_sha256": "dd9a89a019b4849f66ab75455fe7bdf931311042cbb0f0f97acc061539703180",
+    "font_size": 47,
+    "stroke": 4,
+    "fill": "#ffffff",
+    "stroke_fill": "#171319",
+    "supersampling": 3,
+    "resample": "lanczos",
+    "anchor": "ms",
+    "side": 44,
+    "switch": "hard_cut",
+    "autoshrink": false,
+    "pop": false,
+    "baseline": 914,
+    "band": [
+      864,
+      951
+    ],
+    "native_layout_reason": "Native 9:16 staging keeps full silhouettes above the burned caption band; no landscape crop."
+  }
+}

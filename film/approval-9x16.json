@@ -1,0 +1,11 @@
+{
+  "fingerprint": "2e36ba325c5ad659d76175ebde221742cbb6d9a96d4c12f538715978237cd760",
+  "video": "outputs/preview-sale/preview.mp4",
+  "video_sha256": "4987b2b1556e31ab4be2aa50a82246098a56092b36645e891b53d1a58e41220a",
+  "motion_review": {
+    "review": "outputs/review-01/motion-review.json",
+    "sha256": "84006d5d9e1c0b29ff2de4b8c701b8e7e8959524229bbae398cad6594f455427",
+    "status": "reviewer_passed_not_automatic_aesthetic_judgment"
+  },
+  "note": "Autonomous agent production run for themiless: stress-segment previews (sale bottle handoff 17.91-22.55 and fine paper handoff 44.13-46.77) rendered at native 720x1280, inspected frame-by-frame during repair iterations, motion review pack decoded and completed with all 35 subchecks passing; approval recorded to proceed with the full 56s render."
+}
