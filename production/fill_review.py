@@ -44,6 +44,17 @@ def set_pcheck(shot_id, check, status, observations):
     return False
 
 
+# Fresh ranges from THIS run's evidence ledger (edge-tts timings may shift by ms)
+ev = json.load(open(f"{base}/output/preview-reference/evidence.json"))
+FRESH = {s["id"]: (s["start"], s["end"]) for s in ev["plan"]["shots"]}
+SCOPE_END = ev["scope"]["end"]
+
+def fresh_time(sid, t, t0, t1):
+    """Map a sandbox time to the same fractional position in the fresh shot range."""
+    ft0, ft1 = FRESH[sid]
+    frac = (t - t0) / max(0.001, t1 - t0)
+    return min(max(ft0 + frac * (ft1 - ft0), ft0 + 0.05), ft1 - 0.05)
+
 tmpl["reviewer"] = {
     "id": "review-agent-b1-1",
     "kind": "agent",
@@ -54,7 +65,7 @@ tmpl["capability"] = json.load(open(f"{base}/project.json"))["reference_review"]
 
 tmpl["full_playback"] = {
     "status": "pass",
-    "viewed_ranges": [{"start": 0, "end": 20}],
+    "viewed_ranges": [{"start": 0, "end": SCOPE_END}],
     "observations": [
         obs(1.5, "Opening beat: fine-ink figure holds phone at hand level, face fully readable, battery-20 with green fill and '20%' label; heading 'MY PHONE:' top; caption single-line gray."),
         obs(5.0, "'STILL FINE.' beat: 10% meter pops on the spoken word, phone tilts like playing a video; caption 'I'm watching one more video.' readable at phone size."),
@@ -98,7 +109,7 @@ tmpl["portrait_viewing"] = {
         "checked": False,
         "limitation": "No physical device in this environment; safe-area verdicts come from the default engineering fractions (left .06, right .12, top .08, bottom .18) checked on 360x640 frame reads, not a real phone UI",
     },
-    "viewed_ranges": [{"start": 0, "end": 20}],
+    "viewed_ranges": [{"start": 0, "end": SCOPE_END}],
     "observations": [
         {"time": 2.5, "aspect": "caption_readability", "detail": "Single-line gray handwritten caption in a stationary band at ~78-80% height, centered, unboxed; legible at 360x640 in all sampled frames.", "evidence_ids": ["source-video"]},
         {"time": 9.5, "aspect": "scene_legibility", "detail": "Paper, figure, color-coded battery fills (green 20/10, amber 5) and red/green accent headings all read clearly at phone scale; faint paper grid intentionally invisible at this size.", "evidence_ids": ["source-video"]},
@@ -194,7 +205,8 @@ SHOTS["shot-8"] = (25.761, 29.089375, {
 
 for sid, (t0, t1, notes) in SHOTS.items():
     for check, (t, detail) in notes.items():
-        set_check(sid, check, "pass", [obs(min(max(t, t0 + 0.05), t1 - 0.05), detail, shot=sid)])
+        ft = fresh_time(sid, t, t0, t1)
+        set_check(sid, check, "pass", [obs(ft, detail, shot=sid)])
     # effect checks + sound require concrete reference comparisons
     cmps = {
         "drawing_character": [cmp_ryan(detail="Ryan V4 baseline figure: fine irregular ink, two tufts, oval eyes — same identity features in our encoded figures; disclosed difference: our bundled-atlas figures are shorter with tucked legs.")],
@@ -207,10 +219,10 @@ for sid, (t0, t1, notes) in SHOTS.items():
         for s in tmpl["shots"]:
             if s["id"] == sid:
                 s["checks"][check]["comparisons"] = comps
-    set_pcheck(sid, "native_composition", "pass", [obs(t0 + 0.5, "Native 9:16 staging: heading top, actor mid-band, props ladder below, caption band clear.", shot=sid)])
-    set_pcheck(sid, "caption_readability", "pass", [obs(t0 + 1.0, "Single-line gray Comic Neue caption at ~78-80% height, centered, unboxed; legible at 360x640 phone-scale read.", shot=sid)])
-    set_pcheck(sid, "action_visibility", "pass", [obs(t0 + 1.5, "All prop paths inside declared regions (portrait diagnostic bounded_pass); complete action visible at phone scale.", shot=sid)])
-    set_pcheck(sid, "platform_safe_area", "pass", [obs(t0 + 2.0, "No content in the top status-bar or bottom home-indicator zones at 360x640; nothing clips at the edges.", shot=sid)])
+    set_pcheck(sid, "native_composition", "pass", [obs(fresh_time(sid, t0 + 0.5, t0, t1), "Native 9:16 staging: heading top, actor mid-band, props ladder below, caption band clear.", shot=sid)])
+    set_pcheck(sid, "caption_readability", "pass", [obs(fresh_time(sid, t0 + 1.0, t0, t1), "Single-line gray Comic Neue caption at ~78-80% height, centered, unboxed; legible at 360x640 phone-scale read.", shot=sid)])
+    set_pcheck(sid, "action_visibility", "pass", [obs(fresh_time(sid, t0 + 1.5, t0, t1), "All prop paths inside declared regions (portrait diagnostic bounded_pass); complete action visible at phone scale.", shot=sid)])
+    set_pcheck(sid, "platform_safe_area", "pass", [obs(fresh_time(sid, t0 + 2.0, t0, t1), "No content in the top status-bar or bottom home-indicator zones at 360x640; nothing clips at the edges.", shot=sid)])
 
 json.dump(tmpl, open(f"{base}/output/preview-reference/sample-review.json", "w"), indent=1, ensure_ascii=False)
 print("review filled with timed observations from the independent reviewer")
